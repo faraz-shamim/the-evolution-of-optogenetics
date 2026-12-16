@@ -1,0 +1,26 @@
+{
+ "G1_catalogue": true,
+ "n_P": 77,
+ "P_anion": 45,
+ "P_cation": 32,
+ "P_studies": 24,
+ "lineages_with_ge3": [
+  "Alveolata",
+  "Cryptista",
+  "Stramenopiles",
+  "Viridiplantae"
+ ],
+ "G2_frozen_lineage_criterion_met": false,
+ "G2": true,
+ "G3": true,
+ "lineage_counts_P": {
+  "Cryptista": 33,
+  "Viridiplantae": 13,
+  "Stramenopiles": 12,
+  "Alveolata": 4,
+  "unassigned": 10,
+  "Provora": 1,
+  "Ancyromonadida": 2,
+  "Giant viruses": 2
+ }
+}

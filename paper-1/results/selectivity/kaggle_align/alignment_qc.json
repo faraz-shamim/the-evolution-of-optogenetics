@@ -1,0 +1,59 @@
+{
+  "utc": "2026-12-14T19:32:58.971124+00:00",
+  "mafft": "v7.505 (2022/Apr/10)",
+  "n_sequences": 639,
+  "input_sha256": "eac80edf4d527cfab1ee278d667270e9afba43e8f4acc39fc1b5b335b7453054",
+  "alignments": {
+    "linsi": {
+      "columns": 931,
+      "sha256": "2556fb92e7b8b6b9343848e415524f6dda7885e93766d85da739699062d6d087",
+      "median_identity": 0.190265491604805,
+      "undefined_pairs": 4
+    },
+    "auto": {
+      "columns": 995,
+      "sha256": "a29d62db556175f2cb06ddc11d2d48d3e0b4aa7c97aa2c0eb04f6f10bc0835d0",
+      "median_identity": 0.2048780471086502,
+      "undefined_pairs": 166
+    }
+  },
+  "gate_G3": {
+    "crchr2_full_sequence_in_catalogue": true,
+    "catalogue_id": "CHR00340",
+    "residues": {
+      "83": "E",
+      "90": "E",
+      "97": "E",
+      "101": "E",
+      "123": "E",
+      "253": "D"
+    },
+    "G3_residues_ok": true,
+    "positions_inside_domain": {
+      "83": true,
+      "90": true,
+      "97": true,
+      "101": true,
+      "123": true,
+      "253": true
+    }
+  },
+  "lineage_counts": {
+    "Alveolata": 59,
+    "Ancyromonadida": 3,
+    "Cryptista": 157,
+    "Fungi": 1,
+    "Giant viruses": 5,
+    "Haptophyta": 21,
+    "Opisthokonta": 3,
+    "Provora": 1,
+    "Stramenopiles": 73,
+    "Viridiplantae": 257,
+    "unassigned": 59
+  },
+  "exact_duplicate_groups": 580,
+  "group99": 535,
+  "group95": 495,
+  "group90": 467,
+  "clusters40": 75
+}

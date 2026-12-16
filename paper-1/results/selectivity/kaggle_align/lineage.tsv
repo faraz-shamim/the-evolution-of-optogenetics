@@ -1,0 +1,640 @@
+id	species	catalogue_taxonomic_group	lineage	lineage_source	ncbi_query	ncbi_lineage
+CHR00001	Geminigera cryophila CCMP2564	Cryptista: Cryptophyceae	Cryptista	catalogue		
+CHR00003	Geminigera cryophila CCMP2564	Cryptista: Cryptophyceae	Cryptista	catalogue		
+CHR00004	Rhodomonas sp. M1630	Cryptista: Cryptophyceae	Cryptista	catalogue		
+CHR00007	Rhodomonas sp. M1630	Cryptista: Cryptophyceae	Cryptista	catalogue		
+CHR00008	Rhodomonas sp. CCMP768	Cryptista: Cryptophyceae	Cryptista	catalogue		
+CHR00010	Rhodomonas sp. CCMP768	Cryptista: Cryptophyceae	Cryptista	catalogue		
+CHR00011	Rhodomonas sp. CCMP768	Cryptista: Cryptophyceae	Cryptista	catalogue		
+CHR00013	Rhodomonas sp. CCMP768	Cryptista: Cryptophyceae	Cryptista	catalogue		
+CHR00016	Rhodomonas sp. CCMP768	Cryptista: Cryptophyceae	Cryptista	catalogue		
+CHR00017	Rhodomonas sp. CCMP768	Cryptista: Cryptophyceae	Cryptista	catalogue		
+CHR00018	Rhodomonas sp. CCMP768	Cryptista: Cryptophyceae	Cryptista	catalogue		
+CHR00020	Rhodomonas sp. CCMP768	Cryptista: Cryptophyceae	Cryptista	catalogue		
+CHR00023	Geminigera sp. Caron Lab Isolate	Cryptista: Cryptophyceae	Cryptista	catalogue		
+CHR00024	Geminigera cryophila CCMP2564	Cryptista: Cryptophyceae	Cryptista	catalogue		
+CHR00025	Geminigera sp. Caron Lab Isolate	Cryptista: Cryptophyceae	Cryptista	catalogue		
+CHR00026	Geminigera sp. Caron Lab Isolate	Cryptista: Cryptophyceae	Cryptista	catalogue		
+CHR00027	Geminigera sp. Caron Lab Isolate	Cryptista: Cryptophyceae	Cryptista	catalogue		
+CHR00028	Proteomonas sulcata	Cryptista: Cryptophyceae	Cryptista	catalogue		
+CHR00033	Rhodomonas lens RHODO	Cryptista: Cryptophyceae	Cryptista	catalogue		
+CHR00035	Rhodomonas salina CCMP1319	Cryptista: Cryptophyceae	Cryptista	catalogue		
+CHR00037	Guillardia theta CCMP 2712	Cryptista: Cryptophyceae	Cryptista	catalogue		
+CHR00039	Guillardia theta CCMP 2712	Cryptista: Cryptophyceae	Cryptista	catalogue		
+CHR00040	Geminigera cryophila	Cryptista: Cryptophyceae	Cryptista	catalogue		
+CHR00041	Geminigera cryophila CCMP2564	Cryptista: Cryptophyceae	Cryptista	catalogue		
+CHR00044	Geminigera cryophila CCMP2564	Cryptista: Cryptophyceae	Cryptista	catalogue		
+CHR00048	Rhodomonas sp. M1630	Cryptista: Cryptophyceae	Cryptista	catalogue		
+CHR00050	Rhodomonas sp. CCMP768	Cryptista: Cryptophyceae	Cryptista	catalogue		
+CHR00053	Rhodomonas abbreviata Caron Lab Isolate	Cryptista: Cryptophyceae	Cryptista	catalogue		
+CHR00055	Proteomonas sulcata CCMP704	Cryptista: Cryptophyceae	Cryptista	catalogue		
+CHR00057	Guillardia theta CCMP 2712	Cryptista: Cryptophyceae	Cryptista	catalogue		
+CHR00058	Guillardia theta CCMP 2712	Cryptista: Cryptophyceae	Cryptista	catalogue		
+CHR00063	Hanusia phi CCMP325	Cryptista: Cryptophyceae	Cryptista	catalogue		
+CHR00065	Baffinella frigidus CCMP2293	Cryptista: Cryptophyceae	Cryptista	catalogue		
+CHR00070	Rhodomonas salina CCMP1319	Cryptista: Cryptophyceae	Cryptista	catalogue		
+CHR00072	Cryptophyta sp. ex Tiarina fusus LIS	Cryptista: Cryptophyceae	Cryptista	catalogue		
+CHR00075	Baffinella frigidus CCMP2293	Cryptista: Cryptophyceae	Cryptista	catalogue		
+CHR00078	Baffinella frigidus CCMP2293	Cryptista: Cryptophyceae	Cryptista	catalogue		
+CHR00083	Proteomonas sulcata CCMP704	Cryptista: Cryptophyceae	Cryptista	catalogue		
+CHR00086	Hemiselmis andersenii CCMP1180	Cryptista: Cryptophyceae	Cryptista	catalogue		
+CHR00089	Hemiselmis rufescens PCC563	Cryptista: Cryptophyceae	Cryptista	catalogue		
+CHR00090	Proteomonas sulcata CCMP 704	Cryptista: Cryptophyceae	Cryptista	catalogue		
+CHR00093	Proteomonas sulcata CCMP704	Cryptista: Cryptophyceae	Cryptista	catalogue		
+CHR00094	Geminigera sp. Caron Lab Isolate	Cryptista: Cryptophyceae	Cryptista	catalogue		
+CHR00095	Chroomonas cf. mesostigmatica	Cryptista: Cryptophyceae	Cryptista	catalogue		
+CHR00116	Cryptomonas paramecium CCAP977/2a	Cryptista: Cryptophyceae	Cryptista	catalogue		
+CHR00117	Rhodomonas sp.	Cryptista: Cryptophyceae	Cryptista	catalogue		
+CHR00119	Rhodomonas sp.	Cryptista: Cryptophyceae	Cryptista	catalogue		
+CHR00120	Rhodomonas sp. CCMP768	Cryptista: Cryptophyceae	Cryptista	catalogue		
+CHR00121	Rhodomonas sp. CCMP768	Cryptista: Cryptophyceae	Cryptista	catalogue		
+CHR00124	Rhodomonas sp. CCMP768	Cryptista: Cryptophyceae	Cryptista	catalogue		
+CHR00125	Cryptomonas paramecium CCAP977/2a	Cryptista: Cryptophyceae	Cryptista	catalogue		
+CHR00126	Cryptomonas paramecium CCAP977/2a	Cryptista: Cryptophyceae	Cryptista	catalogue		
+CHR00128	Rhodomonas sp. CCMP768	Cryptista: Cryptophyceae	Cryptista	catalogue		
+CHR00129	Cryptomonas paramecium CCAP977/2a	Cryptista: Cryptophyceae	Cryptista	catalogue		
+CHR00130	Proteomonas sulcata CCMP704	Cryptista: Cryptophyceae	Cryptista	catalogue		
+CHR00131	Proteomonas sulcata	Cryptista: Cryptophyceae	Cryptista	catalogue		
+CHR00132	Proteomonas sulcata CCMP704	Cryptista: Cryptophyceae	Cryptista	catalogue		
+CHR00133	Guillardia theta CCMP 2712	Cryptista: Cryptophyceae	Cryptista	catalogue		
+CHR00135	Guillardia theta	Cryptista: Cryptophyceae	Cryptista	catalogue		
+CHR00136	Guillardia theta CCMP 2712	Cryptista: Cryptophyceae	Cryptista	catalogue		
+CHR00137	Geminigera cryophila CCMP2564	Cryptista: Cryptophyceae	Cryptista	catalogue		
+CHR00140	Rhodomonas salina CCMP1319	Cryptista: Cryptophyceae	Cryptista	catalogue		
+CHR00141	Cryptomonas curvata CCAP979/52	Cryptista: Cryptophyceae	Cryptista	catalogue		
+CHR00142	Rhodomonas salina CCMP1319	Cryptista: Cryptophyceae	Cryptista	catalogue		
+CHR00143	Cryptophyta sp. ex Tiarina fusus LIS	Cryptista: Cryptophyceae	Cryptista	catalogue		
+CHR00144	Rhodomonas lens RHODO	Cryptista: Cryptophyceae	Cryptista	catalogue		
+CHR00145	Rhodomonas salina CCMP1319	Cryptista: Cryptophyceae	Cryptista	catalogue		
+CHR00147	Rhodomonas lens RHODO	Cryptista: Cryptophyceae	Cryptista	catalogue		
+CHR00148	Rhodomonas salina CCMP1319	Cryptista: Cryptophyceae	Cryptista	catalogue		
+CHR00149	Rhodomonas salina CCMP1319	Cryptista: Cryptophyceae	Cryptista	catalogue		
+CHR00150	Rhodomonas abbreviata Caron Lab Isolate	Cryptista: Cryptophyceae	Cryptista	catalogue		
+CHR00151	Baffinella frigidus CCMP2293	Cryptista: Cryptophyceae	Cryptista	catalogue		
+CHR00153	Baffinella frigidus CCMP2293	Cryptista: Cryptophyceae	Cryptista	catalogue		
+CHR00154	Baffinella frigidus CCMP2293	Cryptista: Cryptophyceae	Cryptista	catalogue		
+CHR00158	Baffinella frigidus CCMP2293	Cryptista: Cryptophyceae	Cryptista	catalogue		
+CHR00161	Baffinella frigidus CCMP2293	Cryptista: Cryptophyceae	Cryptista	catalogue		
+CHR00162	Baffinella frigidus CCMP2293	Cryptista: Cryptophyceae	Cryptista	catalogue		
+CHR00165	Baffinella frigidus CCMP2293	Cryptista: Cryptophyceae	Cryptista	catalogue		
+CHR00166	Baffinella frigidus CCMP2293	Cryptista: Cryptophyceae	Cryptista	catalogue		
+CHR00170	Proteomonas sulcata CCMP 704	Cryptista: Cryptophyceae	Cryptista	catalogue		
+CHR00172	Rhodomonas sp. CCMP768	Cryptista: Cryptophyceae	Cryptista	catalogue		
+CHR00174	Rhodomonas lens RHODO	Cryptista: Cryptophyceae	Cryptista	catalogue		
+CHR00178	Rhodomonas sp. CCMP768	Cryptista: Cryptophyceae	Cryptista	catalogue		
+CHR00180	Rhodomonas abbreviata Caron Lab Isolate	Cryptista: Cryptophyceae	Cryptista	catalogue		
+CHR00181	Proteomonas sulcata CCMP 704	Cryptista: Cryptophyceae	Cryptista	catalogue		
+CHR00185	Rhodomonas abbreviata Caron Lab Isolate	Cryptista: Cryptophyceae	Cryptista	catalogue		
+CHR00186	Rhodomonas lens RHODO	Cryptista: Cryptophyceae	Cryptista	catalogue		
+CHR00187	Rhodomonas salina CCMP1319	Cryptista: Cryptophyceae	Cryptista	catalogue		
+CHR00190	Rhodomonas sp. CCMP768	Cryptista: Cryptophyceae	Cryptista	catalogue		
+CHR00191	Guillardia theta CCMP 2712	Cryptista: Cryptophyceae	Cryptista	catalogue		
+CHR00192	Guillardia theta CCMP 2712	Cryptista: Cryptophyceae	Cryptista	catalogue		
+CHR00193	Guillardia theta	Cryptista: Cryptophyceae	Cryptista	catalogue		
+CHR00194	Guillardia theta	Cryptista: Cryptophyceae	Cryptista	catalogue		
+CHR00195	Hanusia phi CCMP325	Cryptista: Cryptophyceae	Cryptista	catalogue		
+CHR00197	Geminigera sp. Caron Lab Isolate	Cryptista: Cryptophyceae	Cryptista	catalogue		
+CHR00200	Proteomonas sulcata CCMP704	Cryptista: Cryptophyceae	Cryptista	catalogue		
+CHR00201	Cryptomonas paramecium CCAP977/2a	Cryptista: Cryptophyceae	Cryptista	catalogue		
+CHR00203	Guillardia theta CCMP 2712	Cryptista: Cryptophyceae	Cryptista	catalogue		
+CHR00204	Guillardia theta CCMP 2712	Cryptista: Cryptophyceae	Cryptista	catalogue		
+CHR00205	Guillardia theta CCMP 2712	Cryptista: Cryptophyceae	Cryptista	catalogue		
+CHR00207	Geminigera sp. Caron Lab Isolate	Cryptista: Cryptophyceae	Cryptista	catalogue		
+CHR00208	Rhodomonas sp.	Cryptista: Cryptophyceae	Cryptista	catalogue		
+CHR00209	Hanusia phi CCMP325	Cryptista: Cryptophyceae	Cryptista	catalogue		
+CHR00210	Rhodomonas sp. CCMP768	Cryptista: Cryptophyceae	Cryptista	catalogue		
+CHR00212	Proteomonas sulcata	Cryptista: Cryptophyceae	Cryptista	catalogue		
+CHR00213	Proteomonas sulcata CCMP704	Cryptista: Cryptophyceae	Cryptista	catalogue		
+CHR00215	Proteomonas sulcata CCMP 704	Cryptista: Cryptophyceae	Cryptista	catalogue		
+CHR00217	Rhodomonas abbreviata Caron Lab Isolate	Cryptista: Cryptophyceae	Cryptista	catalogue		
+CHR00219	Geminigera cryophila	Cryptista: Cryptophyceae	Cryptista	catalogue		
+CHR00220	Geminigera cryophila CCMP2564	Cryptista: Cryptophyceae	Cryptista	catalogue		
+CHR00221	Chroomonas cf. mesostigmatica	Cryptista: Cryptophyceae	Cryptista	catalogue		
+CHR00222	Chroomonas cf. mesostigmatica	Cryptista: Cryptophyceae	Cryptista	catalogue		
+CHR00223	Hemiselmis andersenii CCMP439	Cryptista: Cryptophyceae	Cryptista	catalogue		
+CHR00225	Hemiselmis andersenii CCMP439	Cryptista: Cryptophyceae	Cryptista	catalogue		
+CHR00226	Hemiselmis andersenii CCMP644	Cryptista: Cryptophyceae	Cryptista	catalogue		
+CHR00228	Hemiselmis andersenii CCMP441	Cryptista: Cryptophyceae	Cryptista	catalogue		
+CHR00232	Hemiselmis andersenii CCMP441	Cryptista: Cryptophyceae	Cryptista	catalogue		
+CHR00233	Hemiselmis rufescens PCC563	Cryptista: Cryptophyceae	Cryptista	catalogue		
+CHR00234	Hemiselmis tepida CCMP443	Cryptista: Cryptophyceae	Cryptista	catalogue		
+CHR00235	Hemiselmis viresens PCC157	Cryptista: Cryptophyceae	Cryptista	catalogue		
+CHR00236	Hemiselmis viresens PCC157	Cryptista: Cryptophyceae	Cryptista	catalogue		
+CHR00237	Chroomonas sp.	Cryptista: Cryptophyceae	Cryptista	catalogue		
+CHR00239	Rhodomonas abbreviata Caron Lab Isolate	Cryptista: Cryptophyceae	Cryptista	catalogue		
+CHR00240	Rhodomonas salina CCMP1319	Cryptista: Cryptophyceae	Cryptista	catalogue		
+CHR00243	Geminigera sp. Caron Lab Isolate	Cryptista: Cryptophyceae	Cryptista	catalogue		
+CHR00245	Geminigera sp. Caron Lab Isolate	Cryptista: Cryptophyceae	Cryptista	catalogue		
+CHR00247	Rhodomonas abbreviata Caron Lab Isolate	Cryptista: Cryptophyceae	Cryptista	catalogue		
+CHR00301	Pteromonas angulosa M2612	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00303	Phacotus lenticularis SAG 61-1	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00304	Phacotus lenticularis SAG 61-1	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00306	Chloromonas subdivisa SAG 67.72	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00309	Chlamydomonas sp. M2762	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00311	Brachiomonas submarina CCAC 0069 (M1823)	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00312	Chlamydomonas leiostraca SAG 11-49	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00313	Chlamydomonas applanata	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00314	Chlamydomonas klinobasis	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00315	Dunaliella salina SAG 42.88	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00316	Dunaliella tertiolecta CCMP1320	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00317	Dunaliella tertiolecta CCMP1320	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00321	Dunaliella salina UTEX LB 200	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00322	Dunaliella salina	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00324	Dunaliella salina UTEX LB 1644	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00325	Chlamydomonas cribrum SAG 13.72	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00326	Lobomonas rostrata	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00327	Lobomonas rostrata SAG 45-1	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00328	Chloromonas oogama	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00329	Chloromonas oogama SAG 9.79	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00330	Eudorina elegans CCAC 0011	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00331	Volvox aureus M2242	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00333	Pandorina morum CCAC 0063	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00335	Volvox aureus M1028	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00336	Volvox carteri f. nagariensis	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00337	Volvox carteri f. nagariensis	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00338	Volvox globator ASW 05075	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00339	Gonium pectorale CCAC 0085	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00340	Chlamydomonas reinhardtii	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00344	Volvox aureus	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00346	Volvox aureus M2242	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00347	Eudorina elegans CCAC 0011	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00348	Volvox carteri f. nagariensis	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00350	Chlamydomonas sphaeroides	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00351	Chlamydomonas reinhardtii	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00353	Chlamydomonas debaryana	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00354	Heterochlamydomonas inaequalis SAG 4.75	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00356	Hafniomonas reticulata M0530/1	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00357	Vitreochlamys sp. M2074	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00359	Neochlorosarcina sp. M2315	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00360	Spermatozopsis similis CCAC 0013 (M0563/1)	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00362	Botryococcus sudeticus UTEX 2629	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00363	Spermatozopsis exsultans M0562	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00365	Brachiomonas submarina CCAC 0069 (M1823)	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00366	Haematococcus pluvialis	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00367	Haematococcus pluvialis CCAC 0055	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00369	Stephanosphaera pluvialis SAG 78-1a	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00370	Haematococcus droebakensis	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00376	Chlamydomonas pitschmannii SAG 14.73	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00378	Chlamydomonas bilatus SAG 7.72	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00379	Chlamydomonas bilatus SAG 7.72	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00381	Chlamydomonas bilatus SAG 7.72	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00382	Chlamydomonas bilatus	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00384	Chlamydomonas euryale CCMP219	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00391	Chlamydomonas eustigma	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00397	Chlamydomonas noctigama SAG 36.72	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00398	Chlorococcum oleofaciens SAG 30.93	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00399	Chloromonas sp. AAM2	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00401	Stigeoclonium helveticum SAG 477-1	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00402	Chlamydomonas asymmetrica	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00404	Oogamochlamys gigantea SAG 44.91	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00405	Hafniomonas reticulata M0530/1	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00406	Hafniomonas reticulata	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00407	Pteromonas sp. M2761	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00408	Pteromonas angulosa M2612	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00412	Asteromonas gracilis CCAC 0049 (M1491)	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00415	Chlamydomonas bilatus SAG 7.72	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00417	Chlamydomonas bilatus-A	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00421	Chlamydomonas noctigama SAG 36.72	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00422	Chlamydomonas chlamydogama SAG 11-48b	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00423	Carteria obtusa SAG 39.84	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00424	Chloromonas rosae v. psychrophila UTEX SNO 47	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00425	Chlamydomonas yellowstonensis	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00426	Chloromonas augustae	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00428	Chloromonas typhlos SAG 26.86	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00431	Chlamydomonas sp.	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00432	Chlamydomonas sp. M2779	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00434	Carteria crucifera SAG 8-7a	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00435	Chlamydomonas cf. sp. CCMP681	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00438	Tetraselmis cordiformis CCAC 0051 (M1608/1)	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00441	Tetraselmis striata LANL1001	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00443	Tetraselmis striata PLY443	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00444	Tetraselmis chui	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00445	Tetraselmis subcordiformis UTEX 71	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00448	Tetraselmis striata LANL1001	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00451	Tetraselmis chui PLY429	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00453	Tetraselmis striata	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00457	Tetraselmis striata PLY443	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00459	Tetraselmis chui UTEX LB 232	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00461	Tetraselmis chui PLY429	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00462	Tetraselmis sp. GSL 018	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00463	Tetraselmis astigmatica CCMP880	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00465	Microthamnion kuetzingianum CCAC 0054 (M0423)	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00468	Volvox globator ASW 05075	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00469	Tetraselmis sp. GSL 018	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00470	Tetraselmis chui PLY429	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00471	Tetraselmis chui UTEX LB 232	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00472	Tetraselmis astigmatica CCMP880	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00480	Oltmannsiellopsis viridis NIES 360	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00481	Tetrabaena socialis	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00482	Chlorococcum oleofaciens SAG 30.93	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00483	Characiochloris sp. AAM3	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00485	Spermatozopsis exsultans M0562	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00486	Lobomonas rostrata SAG 45-1	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00487	Gonium pectorale CCAC 0085	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00489	Scherffelia dubia CCAC 0019 (M0795)	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00490	Leptosira obovata SAG 445-1	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00491	Pandorina morum CCAC 0063	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00492	Lobomonas rostrata	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00493	Lobomonas rostrata SAG 45-1	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00494	Chloromonas rosae v. psychrophila UTEX SNO 47	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00495	Chloromonas reticulata A	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00496	Chloromonas typhlos	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00497	Chloromonas typhlos SAG 26.86	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00498	Chloromonas typhlos SAG 26.86	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00500	Chlamydomonas sp. M2779	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00502	Chlamydomonas sp. M2779	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00503	Chlamydomonas chlamydogama SAG 11-48b	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00504	Carteria obtusa SAG 39.84	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00506	Carteria crucifera SAG 8-7a	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00507	Heterochlamydomonas inaequalis	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00508	Heterochlamydomonas inaequalis SAG 4.75	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00509	Mantoniella squamata CCAP 1965/1	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00510	Mantoniella beaufortii RCC2288	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00511	Mantoniella beaufortii RCC2288	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00512	Pyramimonas melkonianii CCMP 722	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00513	Pyramimonas sp. CCMP2087	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00514	Pyramimonas tychotreta RS-11	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00518	Pedinomonas minor	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00519	Pedinomonas tuberculata CCAP 1965/2	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00520	Pedinomonas minor SAG 1965-3	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00522	Mesostigma viride SAG 50-1	Viridiplantae: Streptophyta	Viridiplantae	catalogue		
+CHR00523	Mesostigma viride	Viridiplantae: Streptophyta	Viridiplantae	catalogue		
+CHR00527	Monomastix opisthostigma CCAC 0206 (M2844/1)	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00529	Mantoniella antarctica SL-175	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00530	Mantoniella sp. CCMP1436	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00531	Mantoniella antarctica SL-175	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00532	Mantoniella antarctica SL-175	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00533	Dolichomastix tenuilepis M1680	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00534	Dolichomastix tenuilepis CCMP3274	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00535	Pyramimonas parkeae CCAC 0082 (M1663/1)	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00536	Pyramimonas parkeae CCMP726	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00538	Pyramimonas parkeae	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00539	Pyramimonas amylifera CCMP720	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00540	Pyramimonas amylifera CCMP720	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00541	Cymbomonas sp. M3265	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00542	Cymbomonas tetramitiformis	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00543	Uronema sp. CCAP 334/1	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00544	Klebsormidium nitens NIES2285	Viridiplantae: Streptophyta	Viridiplantae	catalogue		
+CHR00545	Mantoniella squamata CCAP 1965/1	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00546	Mantoniella antarctica SL-175	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00547	Mantoniella sp. CCMP1436	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00548	Mantoniella beaufortii RCC2288	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00549	Mantoniella beaufortii RCC2288	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00550	Dolichomastix tenuilepis M1680	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00551	Dolichomastix tenuilepis CCMP3274	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00553	Haematococcus pluvialis CCAC 0055	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00554	Tetrabaena socialis	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00556	Gonium pectorale	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00558	Chlamydomonas sp. WS7	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00559	Cymbomonas sp. M3265	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00560	Cymbomonas tetramitiformis	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00561	Spermatozopsis similis CCAC 0013 (M0563/1)	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00563	Eudorina sp. 2006-703-Eu-15	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00566	Haematococcus sp. NG2	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00569	Desmodesmus armatus	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00570	Gonium pectorale	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00571	Tetradesmus obliquus	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00573	Scenedesmus sp. ARA3	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00574	Chlamydomonas sp. 3112	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00580	Chlamydomonas asymmetrica	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00586	Tetradesmus obliquus	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00587	Monoraphidium sp. 549	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00591	Yamagishiella unicocca	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00609	Chlamydomonas sphaeroides	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00610	Eudorina sp. 2006-703-Eu-15	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00621	Aplanochytrium stocchinoi	Stramenopiles: Labyrinthulea	Stramenopiles	catalogue		
+CHR00622	Hondaea fermentalgiana FCC1311	Stramenopiles: Labyrinthulea	Stramenopiles	catalogue		
+CHR00623	Schizochytrium sp. CCTCC M209059, Schizochytrium sp. HX-308	Stramenopiles: Labyrinthulea	Stramenopiles	catalogue		
+CHR00625	Aurantiochytrium sp. KH105	Stramenopiles: Labyrinthulea	Stramenopiles	catalogue		
+CHR00626	Aurantiochytrium sp. KH105	Stramenopiles: Labyrinthulea	Stramenopiles	catalogue		
+CHR00627	Thraustochytrium sp. ATCC 26185	Stramenopiles: Labyrinthulea	Stramenopiles	catalogue		
+CHR00628	Aurantiochytrium limacinum ATCC MYA-1381	Stramenopiles: Labyrinthulea	Stramenopiles	catalogue		
+CHR00635	Thraustochytriidae sp. PKU_Mn16	Stramenopiles: Labyrinthulea	Stramenopiles	catalogue		
+CHR00638	Aurantiochytrium sp. KH105	Stramenopiles: Labyrinthulea	Stramenopiles	catalogue		
+CHR00639	Aurantiochytrium sp. KH105	Stramenopiles: Labyrinthulea	Stramenopiles	catalogue		
+CHR00640	Hondaea fermentalgiana FCC1311	Stramenopiles: Labyrinthulea	Stramenopiles	catalogue		
+CHR00641	Thraustochytrium sp. ATCC 26185	Stramenopiles: Labyrinthulea	Stramenopiles	catalogue		
+CHR00642	Aurantiochytrium limacinum ATCC MYA-1381, Aurantiochytrium acetophilum HS399	Stramenopiles: Labyrinthulea	Stramenopiles	catalogue		
+CHR00644	Thraustochytrium sp. X2	Stramenopiles: Labyrinthulea	Stramenopiles	catalogue		
+CHR00645	Aurantiochytrium sp. KH105	Stramenopiles: Labyrinthulea	Stramenopiles	catalogue		
+CHR00646	Aurantiochytrium sp. KH105	Stramenopiles: Labyrinthulea	Stramenopiles	catalogue		
+CHR00647	Hondaea fermentalgiana FCC1311	Stramenopiles: Labyrinthulea	Stramenopiles	catalogue		
+CHR00648	Thraustochytrium sp. ATCC 26185	Stramenopiles: Labyrinthulea	Stramenopiles	catalogue		
+CHR00649	Aurantiochytrium limacinum ATCC MYA-1381	Stramenopiles: Labyrinthulea	Stramenopiles	catalogue		
+CHR00651	Thraustochytriidae sp. PKU_Mn16	Stramenopiles: Labyrinthulea	Stramenopiles	catalogue		
+CHR00657		Stramenopiles: MAST-4	Stramenopiles	catalogue		
+CHR00658		Stramenopiles: MAST-4	Stramenopiles	catalogue		
+CHR00659		Stramenopiles: MAST-4	Stramenopiles	catalogue		
+CHR00660		Stramenopiles: MAST-4	Stramenopiles	catalogue		
+CHR00661		Stramenopiles: MAST-4	Stramenopiles	catalogue		
+CHR00662		Stramenopiles: MAST-4	Stramenopiles	catalogue		
+CHR00663		Stramenopiles: MAST-4	Stramenopiles	catalogue		
+CHR00664	Pyramimonas sp. CCMP2087	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00665	Pyramimonas sp. CCMP2087	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00666	Pyramimonas tychotreta RS-11	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00669	Cymbomonas tetramitiformis	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00671	Coleochaete irregularis UTEX LB 2790	Viridiplantae: Streptophyta	Viridiplantae	catalogue		
+CHR00672	Pyramimonas gelidicola	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00673	Pyramimonas melkonianii CCMP 722	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00674	Chloromonas subdivisa SAG 67.72	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00675	Spermatozopsis exsultans	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00677	Chlamydomonas noctigama SAG 36.72	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00680	Chlamydomonas noctigama SAG 36.72	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00682	Chlamydomonas sp. M2762	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00683	Pteromonas angulosa M2612	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00684	Lobomonas rostrata SAG 45-1	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00685	Pyramimonas amylifera CCMP720	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00686	Coleochaete irregularis UTEX LB 2790	Viridiplantae: Streptophyta	Viridiplantae	catalogue		
+CHR00687	Mantoniella beaufortii RCC2288	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00688	Pyramimonas parkeae CCAC 0082 (M1663/1)	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00689	Pyramimonas parkeae CCMP726	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00691	Mantoniella squamata CCAP 1965/1	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00692	Mantoniella squamata CCAP 1965/1	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00693	Klebsormidium nitens	Viridiplantae: Streptophyta	Viridiplantae	catalogue		
+CHR00694	Crustomastix stigmatica CCMP3273	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00695	Tetraselmis striata LANL1001	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00697	Tetraselmis striata LANL1001	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00699	Tetraselmis striata PLY443	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00701	Tetraselmis chui PLY429	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00702	Tetraselmis chui UTEX LB 232	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00703	Tetraselmis astigmatica CCMP880	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00704	Cymbomonas sp. M3265	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00705	Scherffelia dubia CCAC 0019 (M0795)	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00709	Interfilum paradoxum SAG 338-1	Viridiplantae: Streptophyta	Viridiplantae	catalogue		
+CHR00712	Cymbomonas sp. M3265	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00713	Tetraselmis cordiformis CCAC 0051 (M1608/1)	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00715	Phaeocystis sp. CCMP2710	Haptophyta	Haptophyta	catalogue		
+CHR00716	Phaeocystis rex CCMP2000	Haptophyta	Haptophyta	catalogue		
+CHR00717	Phaeocystis globosa Pg-G	Haptophyta	Haptophyta	catalogue		
+CHR00718	Phaeocystis globosa Pg-G	Haptophyta	Haptophyta	catalogue		
+CHR00720	Phaeocystis antarctica CCMP1374	Haptophyta	Haptophyta	catalogue		
+CHR00722	Phaeocystis antarctica Caron Lab Isolate	Haptophyta	Haptophyta	catalogue		
+CHR00723	Phaeocystis antarctica CCMP1374	Haptophyta	Haptophyta	catalogue		
+CHR00726	Phaeocystis antarctica CCMP1374	Haptophyta	Haptophyta	catalogue		
+CHR00728	Phaeocystis antarctica CCMP1374	Haptophyta	Haptophyta	catalogue		
+CHR00729	Phaeocystis antarctica CCMP1374	Haptophyta	Haptophyta	catalogue		
+CHR00731	Phaeocystis globosa Pg-G	Haptophyta	Haptophyta	catalogue		
+CHR00734	Phaeocystis antarctica CCMP1374	Haptophyta	Haptophyta	catalogue		
+CHR00736	Phaeocystis antarctica CCMP1374	Haptophyta	Haptophyta	catalogue		
+CHR00738	Phaeocystis antarctica Caron Lab Isolate	Haptophyta	Haptophyta	catalogue		
+CHR00740	Phaeocystis antarctica CCMP1374	Haptophyta	Haptophyta	catalogue		
+CHR00745	Crustomastix stigmatica CCMP3273	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00746	Pyramimonas parkeae CCMP726	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00748	Pyramimonas parkeae CCAC 0082 (M1663/1)	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00749	Pyramimonas parkeae CCMP726	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00751	Pyramimonas amylifera CCMP720	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00752	Pyramimonas melkonianii CCMP 722	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00753	Pyramimonas sp. CCMP2087	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00754	Pyramimonas tychotreta RS-11	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00757	Dolichomastix tenuilepis CCMP3274	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00758	Pyramimonas parkeae CCAC 0082 (M1663/1)	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00759	Pyramimonas sp. CCMP2087	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00760	Pyramimonas amylifera CCMP720	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00761	unknown	Giant viruses	Giant viruses	catalogue		
+CHR00762	Mantoniella antarctica SL-175	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00763	Pyramimonas parkeae CCMP726	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00765	unknown	Giant viruses	Giant viruses	catalogue		
+CHR00766	unknown	Giant viruses	Giant viruses	catalogue		
+CHR00767	Mantoniella squamata CCAP 1965/1	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00768	Mantoniella antarctica SL-175	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00769	Mantoniella sp. CCMP1436	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00770	Mantoniella beaufortii RCC2288	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00771	Pyramimonas melkonianii CCMP 722	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00772	Cymbomonas tetramitiformis	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00773	Dolichomastix tenuilepis CCMP3274	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00774	Dolichomastix tenuilepis CCMP3274	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00775	Mantoniella squamata CCAP 1965/1	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00778	Nephroselmis pyriformis CCMP717	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00779	Mantoniella beaufortii RCC2288	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00781	Pyramimonas parkeae CCAC 0082 (M1663/1)	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00786	Cymbomonas sp. M3265	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00789	Cafeteria burkhardae BVI, Cafeteria burkhardae E4-10	Stramenopiles: Bicosoecida	Stramenopiles	catalogue		
+CHR00793	Bilabrum sp.	Stramenopiles: Bicosoecida	Stramenopiles	catalogue		
+CHR00794	Bilabrum sp.	Stramenopiles: Bicosoecida	Stramenopiles	catalogue		
+CHR00795	Cafeteria burkhardae BVI	Stramenopiles: Bicosoecida	Stramenopiles	catalogue		
+CHR00797	Cafeteria burkhardae BVI	Stramenopiles: Bicosoecida	Stramenopiles	catalogue		
+CHR00807	Placidida sp. Caron Lab Isolate	Stramenopiles: Placididea	Stramenopiles	catalogue		
+CHR00811	Ansanella granifera	Alveolata: Dinoflagellata	Alveolata	catalogue		
+CHR00813	Effrenium voratum CCMP421	Alveolata: Dinoflagellata	Alveolata	catalogue		
+CHR00814	Symbiodinium sp. CCMP2430	Alveolata: Dinoflagellata	Alveolata	catalogue		
+CHR00815	Symbiodinium sp. CCMP2430	Alveolata: Dinoflagellata	Alveolata	catalogue		
+CHR00816	Pelagodinium beii RCC1491	Alveolata: Dinoflagellata	Alveolata	catalogue		
+CHR00817	Cafeteria burkhardae BVI	Stramenopiles: Bicosoecida	Stramenopiles	catalogue		
+CHR00819	Scrippsiella hangoei	Alveolata: Dinoflagellata	Alveolata	catalogue		
+CHR00825	Goniomonas pacifica CCMP1869	Cryptista: Goniomonadea	Cryptista	catalogue		
+CHR00843	Bilabrum sp.	Stramenopiles: Bicosoecida	Stramenopiles	catalogue		
+CHR00859	Vitrella brassicaformis CCMP3155	Alveolata: Colpodellida	Alveolata	catalogue		
+CHR00873	Chromera velia CCMP2878	Alveolata: Colpodellida	Alveolata	catalogue		
+CHR00877	Symbiodinium microadriaticum CCMP2467	Alveolata: Dinoflagellata	Alveolata	catalogue		
+CHR00878	Rhodomonas sp. CCMP768	Cryptista: Cryptophyceae	Cryptista	catalogue		
+CHR00879	Rhodomonas lens RHODO	Cryptista: Cryptophyceae	Cryptista	catalogue		
+CHR00880	Rhodomonas sp. CCMP768	Cryptista: Cryptophyceae	Cryptista	catalogue		
+CHR00881	Schizochytrium aggregatum ATCC 28209	Stramenopiles: Labyrinthulea	Stramenopiles	catalogue		
+CHR00882	Tetraselmis subcordiformis	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00883	Aurantiochytrium sp. T66	Stramenopiles: Labyrinthulea	Stramenopiles	catalogue		
+CHR00884	Aurantiochytrium sp. T66	Stramenopiles: Labyrinthulea	Stramenopiles	catalogue		
+CHR00885	Aurantiochytrium sp. T66	Stramenopiles: Labyrinthulea	Stramenopiles	catalogue		
+CHR00886	Aurantiochytrium acetophilum HS399, Schizochytrium sp. TIO01	Stramenopiles: Labyrinthulea	Stramenopiles	catalogue		
+CHR00887	Aurantiochytrium acetophilum HS399	Stramenopiles: Labyrinthulea	Stramenopiles	catalogue		
+CHR00888	Parietichytrium sp. I65-24A	Stramenopiles: Labyrinthulea	Stramenopiles	catalogue		
+CHR00889	Parietichytrium sp. I65-24A	Stramenopiles: Labyrinthulea	Stramenopiles	catalogue		
+CHR00890	Parietichytrium sp. I65-24A	Stramenopiles: Labyrinthulea	Stramenopiles	catalogue		
+CHR00891	Schizochytrium sp. CCTCC M209059	Stramenopiles: Labyrinthulea	Stramenopiles	catalogue		
+CHR00892	Schizochytrium sp. CCTCC M209059	Stramenopiles: Labyrinthulea	Stramenopiles	catalogue		
+CHR00893	Schizochytrium sp. TIO01	Stramenopiles: Labyrinthulea	Stramenopiles	catalogue		
+CHR00894	Schizochytrium sp. TIO01	Stramenopiles: Labyrinthulea	Stramenopiles	catalogue		
+CHR00895	Schizochytrium aggregatum ATCC 28209	Stramenopiles: Labyrinthulea	Stramenopiles	catalogue		
+CHR00896	Thraustochytrium aureum ATCC 34304	Stramenopiles: Labyrinthulea	Stramenopiles	catalogue		
+CHR00897	Thraustochytrium aureum ATCC 34304	Stramenopiles: Labyrinthulea	Stramenopiles	catalogue		
+CHR00898	Thraustochytrium aureum ATCC 34304	Stramenopiles: Labyrinthulea	Stramenopiles	catalogue		
+CHR00899	Chlamydomonas raudensis	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00900	Haematococcus lacustris UTEX 2505	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00901	Tetraselmis subcordiformis	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00902	Hemiselmis rufescens PCC563	Cryptista: Cryptophyceae	Cryptista	catalogue		
+CHR00903	Rhodomonas sp. CCMP760	Cryptista: Cryptophyceae	Cryptista	catalogue		
+CHR00904	Rhodomonas sp. CCAC3407B	Cryptista: Cryptophyceae	Cryptista	catalogue		
+CHR00905	unknown		unassigned	ncbi_taxonomy	unknown	unclassified entries; unclassified sequences
+CHR00906	unknown		unassigned	ncbi_taxonomy	unknown	unclassified entries; unclassified sequences
+CHR00907	unknown		unassigned	ncbi_taxonomy	unknown	unclassified entries; unclassified sequences
+CHR00908	unknown		unassigned	ncbi_taxonomy	unknown	unclassified entries; unclassified sequences
+CHR00909	unknown		unassigned	ncbi_taxonomy	unknown	unclassified entries; unclassified sequences
+CHR00910	unknown		unassigned	ncbi_taxonomy	unknown	unclassified entries; unclassified sequences
+CHR00911	unknown		unassigned	ncbi_taxonomy	unknown	unclassified entries; unclassified sequences
+CHR00912	unknown		unassigned	ncbi_taxonomy	unknown	unclassified entries; unclassified sequences
+CHR00913	unknown		unassigned	ncbi_taxonomy	unknown	unclassified entries; unclassified sequences
+CHR00914	unknown		unassigned	ncbi_taxonomy	unknown	unclassified entries; unclassified sequences
+CHR00915	unknown		unassigned	ncbi_taxonomy	unknown	unclassified entries; unclassified sequences
+CHR00916	unknown		unassigned	ncbi_taxonomy	unknown	unclassified entries; unclassified sequences
+CHR00917	unknown		unassigned	ncbi_taxonomy	unknown	unclassified entries; unclassified sequences
+CHR00918	unknown		unassigned	ncbi_taxonomy	unknown	unclassified entries; unclassified sequences
+CHR00919	unknown		unassigned	ncbi_taxonomy	unknown	unclassified entries; unclassified sequences
+CHR00920	unknown		unassigned	ncbi_taxonomy	unknown	unclassified entries; unclassified sequences
+CHR00921	Symbiodinium tridacnidorum NIES-4076 (Y106)	Alveolata: Dinoflagellata	Alveolata	catalogue		
+CHR00922	Symbiodinium tridacnidorum NIES-4076 (Y106)	Alveolata: Dinoflagellata	Alveolata	catalogue		
+CHR00923	Symbiodinium tridacnidorum NIES-4076 (Y106)	Alveolata: Dinoflagellata	Alveolata	catalogue		
+CHR00924	Symbiodinium tridacnidorum NIES-4076 (Y106)	Alveolata: Dinoflagellata	Alveolata	catalogue		
+CHR00925	Symbiodinium microadriaticum CCMP2467	Alveolata: Dinoflagellata	Alveolata	catalogue		
+CHR00926	Breviolum minutum Mf1.05b.01	Alveolata: Dinoflagellata	Alveolata	catalogue		
+CHR00927	Breviolum minutum Mf1.05b.01	Alveolata: Dinoflagellata	Alveolata	catalogue		
+CHR00928	Breviolum minutum Mf1.05b.01	Alveolata: Dinoflagellata	Alveolata	catalogue		
+CHR00929	unknown		unassigned	ncbi_taxonomy	unknown	unclassified entries; unclassified sequences
+CHR00930	unknown		unassigned	ncbi_taxonomy	unknown	unclassified entries; unclassified sequences
+CHR00931	unknown		unassigned	ncbi_taxonomy	unknown	unclassified entries; unclassified sequences
+CHR00932	unknown		unassigned	ncbi_taxonomy	unknown	unclassified entries; unclassified sequences
+CHR00933	unknown		unassigned	ncbi_taxonomy	unknown	unclassified entries; unclassified sequences
+CHR00934	unknown		unassigned	ncbi_taxonomy	unknown	unclassified entries; unclassified sequences
+CHR00935	unknown		unassigned	ncbi_taxonomy	unknown	unclassified entries; unclassified sequences
+CHR00936	unknown		unassigned	ncbi_taxonomy	unknown	unclassified entries; unclassified sequences
+CHR00937	unknown		unassigned	ncbi_taxonomy	unknown	unclassified entries; unclassified sequences
+CHR00938	unknown		unassigned	ncbi_taxonomy	unknown	unclassified entries; unclassified sequences
+CHR00939	unknown		unassigned	ncbi_taxonomy	unknown	unclassified entries; unclassified sequences
+CHR00940	unknown		unassigned	ncbi_taxonomy	unknown	unclassified entries; unclassified sequences
+CHR00941	unknown		unassigned	ncbi_taxonomy	unknown	unclassified entries; unclassified sequences
+CHR00942	unknown		unassigned	ncbi_taxonomy	unknown	unclassified entries; unclassified sequences
+CHR00943	unknown		unassigned	ncbi_taxonomy	unknown	unclassified entries; unclassified sequences
+CHR00944	unknown		unassigned	ncbi_taxonomy	unknown	unclassified entries; unclassified sequences
+CHR00945	unknown		unassigned	ncbi_taxonomy	unknown	unclassified entries; unclassified sequences
+CHR00946	unknown		unassigned	ncbi_taxonomy	unknown	unclassified entries; unclassified sequences
+CHR00947	unknown		unassigned	ncbi_taxonomy	unknown	unclassified entries; unclassified sequences
+CHR00948	unknown		unassigned	ncbi_taxonomy	unknown	unclassified entries; unclassified sequences
+CHR00949	unknown		unassigned	ncbi_taxonomy	unknown	unclassified entries; unclassified sequences
+CHR00950	unknown		unassigned	ncbi_taxonomy	unknown	unclassified entries; unclassified sequences
+CHR00951	unknown		unassigned	ncbi_taxonomy	unknown	unclassified entries; unclassified sequences
+CHR00952	unknown		unassigned	ncbi_taxonomy	unknown	unclassified entries; unclassified sequences
+CHR00953	unknown		unassigned	ncbi_taxonomy	unknown	unclassified entries; unclassified sequences
+CHR00954	unknown		unassigned	ncbi_taxonomy	unknown	unclassified entries; unclassified sequences
+CHR00955	Vitrella brassicaformis CCMP3155	Alveolata: Colpodellida	Alveolata	catalogue		
+CHR00956	Alphamonas edax	Alveolata: Colpodellida	Alveolata	catalogue		
+CHR00957	Alphamonas edax	Alveolata: Colpodellida	Alveolata	catalogue		
+CHR00958	Alphamonas edax	Alveolata: Colpodellida	Alveolata	catalogue		
+CHR00959	Chromera velia CCMP2878	Alveolata: Colpodellida	Alveolata	catalogue		
+CHR00960	Chromera velia CCMP2878	Alveolata: Colpodellida	Alveolata	catalogue		
+CHR00961	Chromera velia CCMP2878	Alveolata: Colpodellida	Alveolata	catalogue		
+CHR00962	Chromera velia CCMP2878	Alveolata: Colpodellida	Alveolata	catalogue		
+CHR00963	Chromera velia CCMP2878	Alveolata: Colpodellida	Alveolata	catalogue		
+CHR00964	Chromera velia CCMP2878	Alveolata: Colpodellida	Alveolata	catalogue		
+CHR00965	Chromera velia CCMP2878	Alveolata: Colpodellida	Alveolata	catalogue		
+CHR00966	Chromera velia CCMP2878	Alveolata: Colpodellida	Alveolata	catalogue		
+CHR00967	Chromera velia CCMP2878	Alveolata: Colpodellida	Alveolata	catalogue		
+CHR00968	Chromera velia CCMP2878	Alveolata: Colpodellida	Alveolata	catalogue		
+CHR00969	Chromera velia CCMP2878	Alveolata: Colpodellida	Alveolata	catalogue		
+CHR00970	Chromera velia CCMP2878	Alveolata: Colpodellida	Alveolata	catalogue		
+CHR00971	Chromera velia CCMP2878	Alveolata: Colpodellida	Alveolata	catalogue		
+CHR00972	Chromera velia CCMP2878	Alveolata: Colpodellida	Alveolata	catalogue		
+CHR00973	Chromera velia CCMP2878	Alveolata: Colpodellida	Alveolata	catalogue		
+CHR00974	Chromera velia CCMP2878	Alveolata: Colpodellida	Alveolata	catalogue		
+CHR00975	Chromera velia CCMP2878	Alveolata: Colpodellida	Alveolata	catalogue		
+CHR00976	Chromera velia CCMP2878	Alveolata: Colpodellida	Alveolata	catalogue		
+CHR00977	Chromera velia CCMP2878	Alveolata: Colpodellida	Alveolata	catalogue		
+CHR00978	Chromera velia CCMP2878	Alveolata: Colpodellida	Alveolata	catalogue		
+CHR00979	Vitrella brassicaformis CCMP3155	Alveolata: Colpodellida	Alveolata	catalogue		
+CHR00980	Guillardia theta CCMP2712	Cryptista: Cryptophyceae	Cryptista	catalogue		
+CHR00981	Hyphochytrium catenoides	Stramenopiles: Hyphochytriomycetes	Stramenopiles	catalogue		
+CHR00982	Phaeocystis globosa RCC678	Haptophyta	Haptophyta	catalogue		
+CHR00983	Phaeocystis globosa RCC678	Haptophyta	Haptophyta	catalogue		
+CHR00984	Phaeocystis globosa RCC678	Haptophyta	Haptophyta	catalogue		
+CHR00985	Phaeocystis globosa RCC851	Haptophyta	Haptophyta	catalogue		
+CHR00986	Pleodorina starrii NIES 1362	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00987	Pleodorina starrii NIES 1362	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00988	Pleodorina starrii NIES 1362	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00989	Hyphochytrium catenoides	Stramenopiles: Hyphochytriomycetes	Stramenopiles	catalogue		
+CHR00990	Hyphochytrium catenoides	Stramenopiles: Hyphochytriomycetes	Stramenopiles	catalogue		
+CHR00991	Dunaliella salina UTEX LB 1644	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR00992	Baffinella frigidus CCMP2293	Cryptista: Cryptophyceae	Cryptista	catalogue		
+CHR00993	Hanusia phi CCMP325	Cryptista: Cryptophyceae	Cryptista	catalogue		
+CHR00994	Rhodomonas salina CCMP1319	Cryptista: Cryptophyceae	Cryptista	catalogue		
+CHR00995			unassigned	unresolved		
+CHR00996			unassigned	unresolved		
+CHR00997			unassigned	unresolved		
+CHR00998			unassigned	unresolved		
+CHR00999			unassigned	unresolved		
+CHR01000	Stramenopiles sp. TOSAG23-3	Stramenopiles: MAST-4	Stramenopiles	catalogue		
+CHR01001	Stramenopiles sp. TOSAG23-3	Stramenopiles: MAST-4	Stramenopiles	catalogue		
+CHR01002	Cafeteria burkhardae E4-10P	Stramenopiles: Bicosoecida	Stramenopiles	catalogue		
+CHR01003	Chroomonas sp. CCAC1627B	Cryptista: Cryptophyceae	Cryptista	catalogue		
+CHR01004	Rhodomonas sp. CCMP760	Cryptista: Cryptophyceae	Cryptista	catalogue		
+CHR01005	Rhodomonas sp. CCMP760	Cryptista: Cryptophyceae	Cryptista	catalogue		
+CHR01006	Rhodomonas sp. CCAP979/6	Cryptista: Cryptophyceae	Cryptista	catalogue		
+CHR01007	Rhodomonas sp. CCAC1480B	Cryptista: Cryptophyceae	Cryptista	catalogue		
+CHR01008	Rhodomonas sp. CCAC3787B	Cryptista: Cryptophyceae	Cryptista	catalogue		
+CHR01009	Rhodomonas sp. CCAC3407B	Cryptista: Cryptophyceae	Cryptista	catalogue		
+CHR01010	Rhodomonas sp. CCAC3407B	Cryptista: Cryptophyceae	Cryptista	catalogue		
+CHR01011	Rhodomonas sp. CCAC3799B	Cryptista: Cryptophyceae	Cryptista	catalogue		
+CHR01012	Rhodomonas sp. CCAC3799B	Cryptista: Cryptophyceae	Cryptista	catalogue		
+CHR01013	Rhodomonas sp. CCAC3799B	Cryptista: Cryptophyceae	Cryptista	catalogue		
+CHR01014	Rhodomonas sp. CCAC3799B	Cryptista: Cryptophyceae	Cryptista	catalogue		
+CHR01015	Rhodomonas sp. CCAC3799B	Cryptista: Cryptophyceae	Cryptista	catalogue		
+CHR01016			unassigned	unresolved		
+CHR01017	Symbiodinium microadriaticum CCMP2467	Alveolata: Dinoflagellata	Alveolata	catalogue		
+CHR01018	Haematococcus pluvialis SAG 192.80	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR01020	MAST-7B sp. 1	Stramenopiles: MAST-7	Stramenopiles	catalogue		
+CHR01021	MAST-3g SAG S16	Stramenopiles: MAST-3g	Stramenopiles	catalogue		
+CHR01023	Bilabrum sp.	Stramenopiles: Bicosoecida	Stramenopiles	catalogue		
+CHR01024	Wobblia lunata	Stramenopiles: Placidida	Stramenopiles	catalogue		
+CHR01025	Wobblia lunata	Stramenopiles: Placidida	Stramenopiles	catalogue		
+CHR01026			unassigned	unresolved		
+CHR01027	Wobblia lunata	Stramenopiles: Placidida	Stramenopiles	catalogue		
+CHR01028	Wobblia lunata	Stramenopiles: Placidida	Stramenopiles	catalogue		
+CHR01029			unassigned	unresolved		
+CHR01030			unassigned	unresolved		
+CHR01031	Tetraselmis helgolandica	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR01032	Tetraselmis suecica	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR01033	Tetraselmis striata LANL1001	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR01034	Tetraselmis marina	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR01035	Colponema vietnamica Colp-7a	Alveolata: Colponemidia	Alveolata	catalogue		
+CHR01036	Colponema vietnamica Colp-7a	Alveolata: Colponemidia	Alveolata	catalogue		
+CHR01037	Paraphysomonas sp. TARA_MED_95_MAG_00407	Stramenopiles: Chrysophyceae	Stramenopiles	catalogue		
+CHR01038			unassigned	unresolved		
+CHR01039			unassigned	unresolved		
+CHR01040			unassigned	unresolved		
+CHR01041			unassigned	unresolved		
+CHR01042	Tetraselmis sp. KCTC12432BP	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR01043	Tetraselmis sp. M8	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR01044	Ancoracysta twista	Provora: Nebulidia	Provora	catalogue		
+CHR01045	Pigoraptor chileana	Opisthokonta: Filasterea	Opisthokonta	catalogue		
+CHR01046	Pigoraptor chileana	Opisthokonta: Filasterea	Opisthokonta	catalogue		
+CHR01047	Pigoraptor chileana	Opisthokonta: Filasterea	Opisthokonta	catalogue		
+CHR01048	Ancyromonas sigmoides	Ancyromonadida	Ancyromonadida	catalogue		
+CHR01049	Labyrinthula sp. Ha	Stramenopiles: Labyrinthulea	Stramenopiles	catalogue		
+CHR01050	Labyrinthula sp. Ha	Stramenopiles: Labyrinthulea	Stramenopiles	catalogue		
+CHR01051	Labyrinthula sp. Ha	Stramenopiles: Labyrinthulea	Stramenopiles	catalogue		
+CHR01052	Labyrinthula sp. Ha	Stramenopiles: Labyrinthulea	Stramenopiles	catalogue		
+CHR01053	Labyrinthula sp. Ha	Stramenopiles: Labyrinthulea	Stramenopiles	catalogue		
+CHR01054	Phaeocystis globosa CCMP1528 (contamination)		Haptophyta	ncbi_taxonomy	Phaeocystis globosa	cellular organisms; Eukaryota; Haptista; Haptophyta; Prymnesiophyceae; Phaeocystales; Phaeocystaceae; Phaeocystis
+CHR01055	Roombia truncata	Cryptista: Katablepharida	Cryptista	catalogue		
+CHR01058	Goniomonas pacifica CCMP1869	Cryptista: Goniomonadea	Cryptista	catalogue		
+CHR01059	Phaeocystis globosa CCMP1528 (contamination)		Haptophyta	ncbi_taxonomy	Phaeocystis globosa	cellular organisms; Eukaryota; Haptista; Haptophyta; Prymnesiophyceae; Phaeocystales; Phaeocystaceae; Phaeocystis
+CHR01060	Fabomonas tropica	Ancyromonadida	Ancyromonadida	catalogue		
+CHR01061		Giant viruses: Imitervirales: Mesomimiviridae	Giant viruses	catalogue		
+CHR01062		Giant viruses: Imitervirales: Mesomimiviridae	Giant viruses	catalogue		
+CHR01063			unassigned	unresolved		
+CHR01064	Chlamydomonas incerta SAG7.73	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR01065	Edaphochlamys debaryana CCAP 11/70	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR01066	Chlamydomonas schloesseri CCAP 11/173	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR01067	Acetabularia acetabulum	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR01068	Chloroclados australasicus UTEX LB 2686	Viridiplantae: Chlorophyta	Viridiplantae	catalogue		
+CHR01084	Hemiarma marina	Cryptista: Goniomonadea	Cryptista	catalogue		
+CHR01085	Hemiarma marina	Cryptista: Goniomonadea	Cryptista	catalogue		
+CHR01086	Hemiarma marina	Cryptista: Goniomonadea	Cryptista	catalogue		
+CHR01087			unassigned	unresolved		
+CHR01088	Guillardia theta CCMP2712	Cryptista: Cryptophyceae	Cryptista	catalogue		
+CHR01089	Paraphysoderma sedebokerense	Fungi: Blastocladiomycota	Fungi	catalogue		
+CHR01096	Polarella glacialis	Alveolata: Dinoflagellata	Alveolata	catalogue		
+CHR01097	Polarella glacialis	Alveolata: Dinoflagellata	Alveolata	catalogue		
+CHR01098	Polarella glacialis	Alveolata: Dinoflagellata	Alveolata	catalogue		
+CHR01099	Polarella glacialis	Alveolata: Dinoflagellata	Alveolata	catalogue		
+CHR01100	Polarella glacialis	Alveolata: Dinoflagellata	Alveolata	catalogue		
+CHR01101	Polarella glacialis	Alveolata: Dinoflagellata	Alveolata	catalogue		
+CHR01102	Polarella glacialis	Alveolata: Dinoflagellata	Alveolata	catalogue		
+CHR01103	Polarella glacialis	Alveolata: Dinoflagellata	Alveolata	catalogue		
+CHR01104	Polarella glacialis	Alveolata: Dinoflagellata	Alveolata	catalogue		
+CHR01105	Polarella glacialis	Alveolata: Dinoflagellata	Alveolata	catalogue		
+CHR01106	Polarella glacialis	Alveolata: Dinoflagellata	Alveolata	catalogue		
+CHR01107	Polarella glacialis	Alveolata: Dinoflagellata	Alveolata	catalogue		
+CHR01108	Polarella glacialis	Alveolata: Dinoflagellata	Alveolata	catalogue		
+CHR01109	Polarella glacialis	Alveolata: Dinoflagellata	Alveolata	catalogue		
+CHR01110	Nutomonas longa CCAP 1958/5	Ancyromonadida	Ancyromonadida	catalogue		
+CHR01112	Odontella aurita CCMP816 (probable contamination)		Stramenopiles	ncbi_taxonomy	Odontella aurita	cellular organisms; Eukaryota; Sar; Stramenopiles; Ochrophyta; Bacillariophyta; Thalassiosirophyceae; Eupodiscaphycidae; Eupodiscales; Odontellaceae; Odontella
+CHR01113	Odontella aurita CCMP816 (probable contamination)		Stramenopiles	ncbi_taxonomy	Odontella aurita	cellular organisms; Eukaryota; Sar; Stramenopiles; Ochrophyta; Bacillariophyta; Thalassiosirophyceae; Eupodiscaphycidae; Eupodiscales; Odontellaceae; Odontella
+CHR01114			unassigned	unresolved		
+CHR01115			unassigned	unresolved		

@@ -1,0 +1,132 @@
+{
+ "c1_67": 0.23472222222222222,
+ "c1_48": 0.23426573426573427,
+ "m2_67": 0.25925925925925924,
+ "m2_48": 0.2692307692307692,
+ "nn_macro": 0.2822802197802198,
+ "c1_macro": 0.25,
+ "m2_macro": 0.34415584415584416,
+ "e2_events": 71,
+ "e2_distinct": 69,
+ "pool_events": 138,
+ "pool_distinct": 76,
+ "hi_events": 36,
+ "hi_distinct": 34,
+ "hi_all_E2": true,
+ "e1_below30": 55,
+ "e1_n": 67,
+ "g5_plan": {
+  "definition": "outside Cryptophyceae and Chlorophyta (plan definition)",
+  "n": 23,
+  "n_anion": 14,
+  "n_cation": 9,
+  "nn_anion_errors": 4,
+  "nn_cation_errors": 1
+ },
+ "g5_broad": {
+  "definition": "outside all Cryptista and Viridiplantae",
+  "n": 21,
+  "n_anion": 13,
+  "n_cation": 8,
+  "nn_anion_errors": 3,
+  "nn_cation_errors": 0
+ },
+ "unassigned_anchor_n": 8,
+ "unassigned_anchor_errors": 1,
+ "unassigned_anchor_by_fold": {
+  "Alveolata": 1,
+  "Cryptista": 2,
+  "Stramenopiles": 4,
+  "Viridiplantae": 1
+ },
+ "cry_anion": 26,
+ "cry_anion_one_study": 16,
+ "unverified_vir_cation": 12,
+ "unverified_n": 13,
+ "unverified_retrieval": {
+  "full_text": 7,
+  "fragment_only": 3,
+  "none": 3
+ },
+ "excluded_by_status_class": {
+  "group_level:cation": 4,
+  "unverified:cation": 13,
+  "group_level:anion": 18,
+  "contradicted:anion": 1
+ },
+ "e2_folds": 15,
+ "e2_folds_without_verified": 1,
+ "b2_ab_n": 30,
+ "b2_ab_crypt": 24,
+ "b2_issued": 37,
+ "b2_issued_errors": 12,
+ "b2_primary_abstentions": 0,
+ "den": {
+  "primary": [
+   12,
+   11
+  ],
+  "align_auto": [
+   12,
+   11
+  ],
+  "b2_floor015": [
+   12,
+   11
+  ],
+  "b2_floor025": [
+   12,
+   11
+  ],
+  "drop_study_10.1038/srep43358": [
+   12,
+   11
+  ],
+  "dup90": [
+   12,
+   11
+  ],
+  "dup99": [
+   12,
+   11
+  ],
+  "labels_E_only": [
+   10,
+   9
+  ],
+  "labels_catalogue_trust": [
+   24,
+   23
+  ],
+  "labels_noKH": [
+   9,
+   8
+  ],
+  "labels_with_group_level": [
+   13,
+   12
+  ],
+  "no_potassium": [
+   12,
+   11
+  ]
+ },
+ "m2_miss_by_lineage": {
+  "Cryptista": [
+   4,
+   7
+  ],
+  "Viridiplantae": [
+   2,
+   11
+  ],
+  "Stramenopiles": [
+   5,
+   5
+  ],
+  "Alveolata": [
+   3,
+   3
+  ]
+ }
+}

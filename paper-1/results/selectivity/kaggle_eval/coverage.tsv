@@ -1,0 +1,640 @@
+id	in_P	lineage	chr_group	max_identity_to_P	n_P_ge40	n_P_ge30
+CHR00001	0	Cryptista	Cryptophyte ACRs	0.3264	0	14
+CHR00003	0	Cryptista	Cryptophyte ACRs	0.4033	1	13
+CHR00004	1	Cryptista	Cryptophyte ACRs	0.686	13	20
+CHR00007	0	Cryptista	Cryptophyte ACRs	0.8125	18	24
+CHR00008	1	Cryptista	Cryptophyte ACRs	0.8223	16	19
+CHR00010	0	Cryptista	Cryptophyte ACRs	1.0	18	21
+CHR00011	1	Cryptista	Cryptophyte ACRs	0.8223	16	23
+CHR00013	1	Cryptista	Cryptophyte ACRs	0.7562	14	23
+CHR00016	0	Cryptista	Cryptophyte ACRs	0.9959	15	24
+CHR00017	1	Cryptista	Cryptophyte ACRs	0.719	12	21
+CHR00018	0	Cryptista	Cryptophyte ACRs	0.9959	13	22
+CHR00020	1	Cryptista	Cryptophyte ACRs	0.6364	11	19
+CHR00023	0	Cryptista	Cryptophyte ACRs	0.9918	17	23
+CHR00024	1	Cryptista	Cryptophyte ACRs	0.4917	16	23
+CHR00025	0	Cryptista	Cryptophyte ACRs	0.9918	17	23
+CHR00026	0	Cryptista	Cryptophyte ACRs	0.9016	15	23
+CHR00027	0	Cryptista	Cryptophyte ACRs	0.9016	15	23
+CHR00028	0	Cryptista	Cryptophyte ACRs	0.7292	16	24
+CHR00033	1	Cryptista	Cryptophyte ACRs	0.6198	17	22
+CHR00035	1	Cryptista	Cryptophyte ACRs	0.6208	17	22
+CHR00037	1	Cryptista	Cryptophyte ACRs	0.5833	18	23
+CHR00039	1	Cryptista	Cryptophyte ACRs	0.6446	16	23
+CHR00040	1	Cryptista	Cryptophyte ACRs	0.6777	15	23
+CHR00041	0	Cryptista	Cryptophyte ACRs	1.0	16	24
+CHR00044	1	Cryptista	Cryptophyte ACRs	0.6777	15	23
+CHR00048	1	Cryptista	Cryptophyte ACRs	0.5021	7	23
+CHR00050	0	Cryptista	Cryptophyte ACRs	0.9959	16	25
+CHR00053	1	Cryptista	Cryptophyte ACRs	0.7572	3	19
+CHR00055	1	Cryptista	Cryptophyte ACRs	0.3884	0	5
+CHR00057	0	Cryptista	Cryptophyte ACRs	0.3389	0	8
+CHR00058	0	Cryptista	Cryptophyte ACRs	0.3444	0	17
+CHR00063	0	Cryptista	Cryptophyte ACRs	0.3485	0	17
+CHR00065	0	Cryptista	Cryptophyte ACRs	0.3347	0	18
+CHR00070	1	Cryptista	Cryptophyte ACRs	0.7695	2	20
+CHR00072	0	Cryptista	Cryptophyte ACRs	0.9959	4	21
+CHR00075	1	Cryptista	Cryptophyte ACRs	0.5958	14	23
+CHR00078	1	Cryptista	Cryptophyte ACRs	0.5579	12	21
+CHR00083	1	Cryptista	Cryptophyte ACRs	0.4792	11	23
+CHR00086	0	Cryptista	Cryptophyte ACRs	0.3264	0	8
+CHR00089	0	Cryptista	Cryptophyte ACRs	0.3264	0	4
+CHR00090	0	Cryptista	Cryptophyte ACRs	0.5909	1	25
+CHR00093	1	Cryptista	Cryptophyte ACRs	0.3802	0	22
+CHR00094	0	Cryptista	Cryptophyte ACRs	0.8922	18	24
+CHR00095	0	Cryptista	Cryptophyte ACRs	0.3188	0	2
+CHR00116	0	Cryptista	Cryptophyte CCRs	0.3184	0	4
+CHR00117	0	Cryptista	Cryptophyte CCRs	0.3676	0	5
+CHR00119	0	Cryptista	Cryptophyte CCRs	0.3715	0	6
+CHR00120	0	Cryptista	Cryptophyte CCRs	0.3695	0	5
+CHR00121	0	Cryptista	Cryptophyte CCRs	0.3695	0	5
+CHR00124	0	Cryptista	Cryptophyte CCRs	0.3655	0	7
+CHR00125	0	Cryptista	Cryptophyte CCRs	0.3429	0	5
+CHR00126	0	Cryptista	Cryptophyte CCRs	0.3143	0	4
+CHR00128	0	Cryptista	Cryptophyte CCRs	0.3735	0	7
+CHR00129	0	Cryptista	Cryptophyte CCRs	0.3651	0	6
+CHR00130	0	Cryptista	Cryptophyte CCRs	0.5101	4	6
+CHR00131	0	Cryptista	Cryptophyte CCRs	0.5101	4	6
+CHR00132	0	Cryptista	Cryptophyte CCRs	0.5101	4	6
+CHR00133	0	Cryptista	Cryptophyte CCRs	0.996	2	6
+CHR00135	1	Cryptista	Cryptophyte CCRs	0.3833	0	4
+CHR00136	0	Cryptista	Cryptophyte CCRs	0.996	2	6
+CHR00137	0	Cryptista	Cryptophyte CCRs	0.6883	2	6
+CHR00140	1	Cryptista	Cryptophyte CCRs	0.5514	1	3
+CHR00141	0	Cryptista	Cryptophyte CCRs	0.5038	3	5
+CHR00142	0	Cryptista	Cryptophyte CCRs	0.6908	3	5
+CHR00143	0	Cryptista	Cryptophyte CCRs	0.6908	3	5
+CHR00144	0	Cryptista	Cryptophyte CCRs	0.7176	3	5
+CHR00145	0	Cryptista	Cryptophyte CCRs	0.7176	3	5
+CHR00147	0	Cryptista	Cryptophyte CCRs	0.9733	3	6
+CHR00148	0	Cryptista	Cryptophyte CCRs	0.9924	3	5
+CHR00149	0	Cryptista	Cryptophyte CCRs	0.9962	3	5
+CHR00150	1	Cryptista	Cryptophyte CCRs	0.8015	2	4
+CHR00151	0	Cryptista	Cryptophyte CCRs	0.6107	3	5
+CHR00153	0	Cryptista	Cryptophyte CCRs	0.6107	3	5
+CHR00154	0	Cryptista	Cryptophyte CCRs	0.6107	3	5
+CHR00158	0	Cryptista	Cryptophyte CCRs	0.6145	3	5
+CHR00161	0	Cryptista	Cryptophyte CCRs	0.6145	3	5
+CHR00162	0	Cryptista	Cryptophyte CCRs	0.6107	3	5
+CHR00165	0	Cryptista	Cryptophyte CCRs	0.5878	3	5
+CHR00166	0	Cryptista	Cryptophyte CCRs	0.4656	3	3
+CHR00170	0	Cryptista	Cryptophyte CCRs	0.5992	3	5
+CHR00172	0	Cryptista	Cryptophyte CCRs	0.8144	3	4
+CHR00174	1	Cryptista	Cryptophyte CCRs	0.4885	2	3
+CHR00178	0	Cryptista	Cryptophyte CCRs	0.6932	3	3
+CHR00180	0	Cryptista	Cryptophyte CCRs	0.5871	3	6
+CHR00181	0	Cryptista	Cryptophyte CCRs	0.5878	3	6
+CHR00185	0	Cryptista	Cryptophyte CCRs	0.6107	3	5
+CHR00186	0	Cryptista	Cryptophyte CCRs	0.5344	3	7
+CHR00187	0	Cryptista	Cryptophyte CCRs	0.5382	3	7
+CHR00190	0	Cryptista	Cryptophyte CCRs	0.375	0	7
+CHR00191	0	Cryptista	Cryptophyte CCRs	0.371	0	4
+CHR00192	0	Cryptista	Cryptophyte CCRs	0.371	0	4
+CHR00193	0	Cryptista	Cryptophyte CCRs	0.371	0	4
+CHR00194	0	Cryptista	Cryptophyte CCRs	0.3589	0	6
+CHR00195	0	Cryptista	Cryptophyte CCRs	0.3734	0	6
+CHR00197	0	Cryptista	Cryptophyte CCRs	0.4777	2	6
+CHR00200	0	Cryptista	Cryptophyte CCRs	0.6015	3	6
+CHR00201	0	Cryptista	Cryptophyte CCRs	0.3655	0	6
+CHR00203	0	Cryptista	Cryptophyte CCRs	0.4737	3	6
+CHR00204	0	Cryptista	Cryptophyte CCRs	0.4737	3	6
+CHR00205	0	Cryptista	Cryptophyte CCRs	0.4737	3	6
+CHR00207	0	Cryptista	Cryptophyte CCRs	0.3388	0	7
+CHR00208	0	Cryptista	Cryptophyte CCRs	0.4656	2	5
+CHR00209	0	Cryptista	Cryptophyte CCRs	0.4575	2	6
+CHR00210	0	Cryptista	Cryptophyte CCRs	0.4472	2	3
+CHR00212	0	Cryptista	Cryptophyte CCRs	0.4899	4	6
+CHR00213	0	Cryptista	Cryptophyte CCRs	0.4899	4	6
+CHR00215	0	Cryptista	Cryptophyte CCRs	0.4899	4	6
+CHR00217	0	Cryptista	Cryptophyte CCRs	0.502	4	6
+CHR00219	0	Cryptista	Cryptophyte CCRs	0.4939	3	6
+CHR00220	0	Cryptista	Cryptophyte CCRs	0.4939	3	6
+CHR00221	0	Cryptista	Cryptophyte CCRs	0.4858	3	5
+CHR00222	0	Cryptista	Cryptophyte CCRs	0.4899	3	5
+CHR00223	0	Cryptista	Cryptophyte CCRs	0.4413	2	4
+CHR00225	0	Cryptista	Cryptophyte CCRs	0.4413	2	4
+CHR00226	0	Cryptista	Cryptophyte CCRs	0.4413	2	4
+CHR00228	0	Cryptista	Cryptophyte CCRs	0.4413	2	4
+CHR00232	0	Cryptista	Cryptophyte CCRs	0.4413	2	4
+CHR00233	0	Cryptista	Cryptophyte CCRs	0.4332	2	4
+CHR00234	0	Cryptista	Cryptophyte CCRs	0.4291	2	4
+CHR00235	0	Cryptista	Cryptophyte CCRs	0.4372	3	5
+CHR00236	0	Cryptista	Cryptophyte CCRs	0.4372	3	5
+CHR00237	0	Cryptista	Cryptophyte CCRs	0.4777	2	5
+CHR00239	0	Cryptista	Cryptophyte CCRs	0.4858	4	6
+CHR00240	0	Cryptista	Cryptophyte CCRs	0.4696	4	5
+CHR00243	0	Cryptista	Cryptophyte CCRs	0.3975	0	5
+CHR00245	0	Cryptista	Cryptophyte CCRs	0.4689	2	6
+CHR00247	1	Cryptista	Cryptophyte CCRs	0.5514	1	4
+CHR00301	0	Viridiplantae	Green algal CCRs	0.6141	8	9
+CHR00303	0	Viridiplantae	Green algal CCRs	0.61	8	9
+CHR00304	0	Viridiplantae	Green algal CCRs	0.6307	8	9
+CHR00306	0	Viridiplantae	Green algal CCRs	0.6349	8	10
+CHR00309	0	Viridiplantae	Green algal CCRs	0.6224	8	10
+CHR00311	0	Viridiplantae	Green algal CCRs	0.6349	8	10
+CHR00312	0	Viridiplantae	Green algal CCRs	0.639	8	10
+CHR00313	0	Viridiplantae	Green algal CCRs	0.6307	8	9
+CHR00314	0	Viridiplantae	Green algal CCRs	0.6017	8	9
+CHR00315	0	Viridiplantae	Green algal CCRs	0.5892	8	9
+CHR00316	0	Viridiplantae	Green algal CCRs	0.5892	8	9
+CHR00317	0	Viridiplantae	Green algal CCRs	0.5892	8	9
+CHR00321	0	Viridiplantae	Green algal CCRs	0.5934	8	9
+CHR00322	0	Viridiplantae	Green algal CCRs	0.5851	8	9
+CHR00324	0	Viridiplantae	Green algal CCRs	0.6017	8	9
+CHR00325	0	Viridiplantae	Green algal CCRs	0.7054	8	10
+CHR00326	0	Viridiplantae	Green algal CCRs	0.7344	8	11
+CHR00327	0	Viridiplantae	Green algal CCRs	0.7386	8	11
+CHR00328	1	Viridiplantae	Green algal CCRs	0.7884	7	9
+CHR00329	0	Viridiplantae	Green algal CCRs	1.0	8	10
+CHR00330	0	Viridiplantae	Green algal CCRs	0.8008	8	10
+CHR00331	0	Viridiplantae	Green algal CCRs	0.8091	8	11
+CHR00333	0	Viridiplantae	Green algal CCRs	0.7967	8	10
+CHR00335	0	Viridiplantae	Green algal CCRs	0.805	8	11
+CHR00336	0	Viridiplantae	Green algal CCRs	0.7875	8	10
+CHR00337	0	Viridiplantae	Green algal CCRs	0.805	8	10
+CHR00338	0	Viridiplantae	Green algal CCRs	0.7884	8	10
+CHR00339	0	Viridiplantae	Green algal CCRs	0.805	8	10
+CHR00340	1	Viridiplantae	Green algal CCRs	0.7884	7	9
+CHR00344	0	Viridiplantae	Green algal CCRs	0.7759	8	10
+CHR00346	0	Viridiplantae	Green algal CCRs	0.7759	8	10
+CHR00347	0	Viridiplantae	Green algal CCRs	0.7676	8	9
+CHR00348	1	Viridiplantae	Green algal CCRs	0.6763	7	8
+CHR00350	0	Viridiplantae	Green algal CCRs	0.7552	8	9
+CHR00351	1	Viridiplantae	Green algal CCRs	0.6763	7	9
+CHR00353	0	Viridiplantae	Green algal CCRs	0.7344	8	10
+CHR00354	0	Viridiplantae	Green algal CCRs	0.7261	8	10
+CHR00356	0	Viridiplantae	Green algal CCRs	0.6224	8	10
+CHR00357	0	Viridiplantae	Green algal CCRs	0.6224	8	10
+CHR00359	0	Viridiplantae	Green algal CCRs	0.6141	8	9
+CHR00360	0	Viridiplantae	Green algal CCRs	0.6432	8	10
+CHR00362	0	Viridiplantae	Green algal CCRs	0.6224	8	9
+CHR00363	0	Viridiplantae	Green algal CCRs	0.6141	8	9
+CHR00365	0	Viridiplantae	Green algal CCRs	0.6224	8	9
+CHR00366	0	Viridiplantae	Green algal CCRs	0.6349	8	9
+CHR00367	0	Viridiplantae	Green algal CCRs	0.6349	8	9
+CHR00369	0	Viridiplantae	Green algal CCRs	0.6266	8	9
+CHR00370	0	Viridiplantae	Green algal CCRs	0.6307	8	9
+CHR00376	0	Viridiplantae	Green algal CCRs	0.6266	8	9
+CHR00378	0	Viridiplantae	Green algal CCRs	0.6432	8	9
+CHR00379	0	Viridiplantae	Green algal CCRs	0.6432	8	9
+CHR00381	0	Viridiplantae	Green algal CCRs	0.6432	8	9
+CHR00382	0	Viridiplantae	Green algal CCRs	0.6349	8	9
+CHR00384	0	Viridiplantae	Green algal CCRs	0.668	8	9
+CHR00391	0	Viridiplantae	Green algal CCRs	0.6224	8	9
+CHR00397	0	Viridiplantae	Green algal CCRs	0.61	8	9
+CHR00398	0	Viridiplantae	Green algal CCRs	0.5809	8	10
+CHR00399	0	Viridiplantae	Green algal CCRs	0.6058	8	9
+CHR00401	0	Viridiplantae	Green algal CCRs	0.5768	8	9
+CHR00402	0	Viridiplantae	Green algal CCRs	0.6556	8	10
+CHR00404	0	Viridiplantae	Green algal CCRs	0.6224	8	9
+CHR00405	0	Viridiplantae	Green algal CCRs	0.556	8	9
+CHR00406	0	Viridiplantae	Green algal CCRs	0.556	8	9
+CHR00407	0	Viridiplantae	Green algal CCRs	0.5809	8	8
+CHR00408	0	Viridiplantae	Green algal CCRs	0.5809	8	8
+CHR00412	0	Viridiplantae	Green algal CCRs	0.6058	8	9
+CHR00415	0	Viridiplantae	Green algal CCRs	0.556	8	9
+CHR00417	0	Viridiplantae	Green algal CCRs	0.5353	8	8
+CHR00421	0	Viridiplantae	Green algal CCRs	0.5519	8	8
+CHR00422	0	Viridiplantae	Green algal CCRs	0.6058	8	10
+CHR00423	0	Viridiplantae	Green algal CCRs	0.5975	8	10
+CHR00424	0	Viridiplantae	Green algal CCRs	0.9087	8	9
+CHR00425	1	Viridiplantae	Green algal CCRs	0.6058	6	7
+CHR00426	1	Viridiplantae	Green algal CCRs	0.5892	6	7
+CHR00428	0	Viridiplantae	Green algal CCRs	1.0	8	9
+CHR00431	0	Viridiplantae	Green algal CCRs	0.7427	8	9
+CHR00432	0	Viridiplantae	Green algal CCRs	0.7427	8	9
+CHR00434	0	Viridiplantae	Green algal CCRs	0.5685	8	10
+CHR00435	0	Viridiplantae	Green algal CCRs	0.556	8	9
+CHR00438	0	Viridiplantae	Green algal CCRs	0.7427	8	9
+CHR00441	1	Viridiplantae	Green algal CCRs	0.888	7	9
+CHR00443	0	Viridiplantae	Green algal CCRs	1.0	8	10
+CHR00444	0	Viridiplantae	Green algal CCRs	1.0	8	10
+CHR00445	1	Viridiplantae	Green algal CCRs	0.888	7	9
+CHR00448	0	Viridiplantae	Green algal CCRs	0.5934	8	9
+CHR00451	0	Viridiplantae	Green algal CCRs	0.5809	8	9
+CHR00453	0	Viridiplantae	Green algal CCRs	0.6058	8	9
+CHR00457	0	Viridiplantae	Green algal CCRs	0.6058	8	9
+CHR00459	0	Viridiplantae	Green algal CCRs	0.5809	8	9
+CHR00461	0	Viridiplantae	Green algal CCRs	0.5851	8	9
+CHR00462	0	Viridiplantae	Green algal CCRs	0.5892	8	9
+CHR00463	0	Viridiplantae	Green algal CCRs	0.5768	8	10
+CHR00465	0	Viridiplantae	Green algal CCRs	0.5934	8	10
+CHR00468	0	Viridiplantae	Green algal CCRs	0.639	8	10
+CHR00469	0	Viridiplantae	Green algal CCRs	0.5145	8	9
+CHR00470	0	Viridiplantae	Green algal CCRs	0.5353	8	9
+CHR00471	0	Viridiplantae	Green algal CCRs	0.5394	8	9
+CHR00472	0	Viridiplantae	Green algal CCRs	0.5353	8	9
+CHR00480	0	Viridiplantae	Green algal CCRs	0.6349	8	9
+CHR00481	0	Viridiplantae	Green algal CCRs	0.6971	8	9
+CHR00482	0	Viridiplantae	Green algal CCRs	0.5643	8	9
+CHR00483	0	Viridiplantae	Green algal CCRs	0.5519	8	9
+CHR00485	0	Viridiplantae	Green algal CCRs	0.5685	8	9
+CHR00486	0	Viridiplantae	Green algal CCRs	0.5851	8	9
+CHR00487	0	Viridiplantae	Green algal CCRs	0.6556	8	12
+CHR00489	0	Viridiplantae	Green algal CCRs	0.6473	8	9
+CHR00490	0	Viridiplantae	Green algal CCRs	0.6017	8	11
+CHR00491	0	Viridiplantae	Green algal CCRs	0.7012	8	10
+CHR00492	0	Viridiplantae	Green algal CCRs	0.5062	8	9
+CHR00493	0	Viridiplantae	Green algal CCRs	0.5062	8	9
+CHR00494	0	Viridiplantae	Green algal CCRs	0.4564	6	8
+CHR00495	0	Viridiplantae	Green algal CCRs	0.4523	7	9
+CHR00496	0	Viridiplantae	Green algal CCRs	0.4523	7	9
+CHR00497	0	Viridiplantae	Green algal CCRs	0.4523	7	9
+CHR00498	0	Viridiplantae	Green algal CCRs	0.4523	7	9
+CHR00500	0	Viridiplantae	Green algal CCRs	0.4564	6	9
+CHR00502	0	Viridiplantae	Green algal CCRs	0.4523	6	9
+CHR00503	0	Viridiplantae	Green algal CCRs	0.5187	8	10
+CHR00504	0	Viridiplantae	Green algal CCRs	0.4689	6	10
+CHR00506	0	Viridiplantae	Green algal CCRs	0.5228	8	9
+CHR00507	0	Viridiplantae	Green algal CCRs	0.5934	8	12
+CHR00508	0	Viridiplantae	Green algal CCRs	0.5934	8	12
+CHR00509	0	Viridiplantae	Green algal CCRs	0.4833	7	13
+CHR00510	0	Viridiplantae	Green algal CCRs	0.4583	7	12
+CHR00511	0	Viridiplantae	Green algal CCRs	0.4542	7	11
+CHR00512	0	Viridiplantae	Green algal CCRs	0.4625	6	11
+CHR00513	0	Viridiplantae	Green algal CCRs	0.45	6	10
+CHR00514	0	Viridiplantae	Green algal CCRs	0.4375	6	10
+CHR00518	0	Viridiplantae	Green algal CCRs	0.5228	9	11
+CHR00519	0	Viridiplantae	Green algal CCRs	0.5311	9	11
+CHR00520	0	Viridiplantae	Green algal CCRs	0.5104	8	9
+CHR00522	0	Viridiplantae	Green algal CCRs	0.4083	2	10
+CHR00523	0	Viridiplantae	Green algal CCRs	0.4208	2	9
+CHR00527	0	Viridiplantae	Green algal CCRs	0.4333	5	11
+CHR00529	0	Viridiplantae	Green algal CCRs	0.4542	7	11
+CHR00530	0	Viridiplantae	Green algal CCRs	0.4542	7	11
+CHR00531	0	Viridiplantae	Green algal CCRs	0.4125	2	8
+CHR00532	0	Viridiplantae	Green algal CCRs	0.4042	3	8
+CHR00533	0	Viridiplantae	Green algal CCRs	0.4958	7	12
+CHR00534	0	Viridiplantae	Green algal CCRs	0.5	7	12
+CHR00535	0	Viridiplantae	Green algal CCRs	0.3917	0	9
+CHR00536	0	Viridiplantae	Green algal CCRs	0.3875	0	9
+CHR00538	0	Viridiplantae	Green algal CCRs	0.3958	0	9
+CHR00539	0	Viridiplantae	Green algal CCRs	0.4458	5	9
+CHR00540	0	Viridiplantae	Green algal CCRs	0.4458	5	9
+CHR00541	0	Viridiplantae	Green algal CCRs	0.4583	7	10
+CHR00542	0	Viridiplantae	Green algal CCRs	0.4542	7	12
+CHR00543	0	Viridiplantae	Green algal CCRs	0.5983	8	9
+CHR00544	1	Viridiplantae	Green algal CCRs	0.3917	0	9
+CHR00545	0	Viridiplantae	Green algal CCRs	0.5	9	11
+CHR00546	0	Viridiplantae	Green algal CCRs	0.5084	9	14
+CHR00547	0	Viridiplantae	Green algal CCRs	0.5084	9	14
+CHR00548	0	Viridiplantae	Green algal CCRs	0.5105	9	10
+CHR00549	0	Viridiplantae	Green algal CCRs	0.5105	9	10
+CHR00550	0	Viridiplantae	Green algal CCRs	0.5042	9	13
+CHR00551	0	Viridiplantae	Green algal CCRs	0.4958	8	11
+CHR00553	0	Viridiplantae	Green algal CCRs	0.6307	8	9
+CHR00554	0	Viridiplantae	Green algal CCRs	0.7925	9	9
+CHR00556	0	Viridiplantae	Green algal CCRs	0.6432	8	11
+CHR00558	0	Viridiplantae	Green algal CCRs	0.7293	8	10
+CHR00559	0	Viridiplantae	Green algal CCRs	0.5	9	11
+CHR00560	0	Viridiplantae	Green algal CCRs	0.5	9	12
+CHR00561	0	Viridiplantae	Green algal CCRs	0.6266	8	10
+CHR00563	0	Viridiplantae	Green algal CCRs	0.775	8	10
+CHR00566	0	Viridiplantae	Green algal CCRs	0.6349	8	9
+CHR00569	0	Viridiplantae	Green algal CCRs	0.5542	8	10
+CHR00570	0	Viridiplantae	Green algal CCRs	0.8216	8	10
+CHR00571	0	Viridiplantae	Green algal CCRs	0.542	8	10
+CHR00573	0	Viridiplantae	Green algal CCRs	0.5504	8	10
+CHR00574	0	Viridiplantae	Green algal CCRs	0.8125	8	10
+CHR00580	0	Viridiplantae	Green algal CCRs	0.5519	8	9
+CHR00586	0	Viridiplantae	Green algal CCRs	0.5546	8	10
+CHR00587	0	Viridiplantae	Green algal CCRs	0.5228	8	9
+CHR00591	0	Viridiplantae	Green algal CCRs	0.7884	8	11
+CHR00609	0	Viridiplantae	Green algal CCRs	0.8174	9	9
+CHR00610	0	Viridiplantae	Green algal CCRs	0.7593	8	10
+CHR00621	0	Stramenopiles	Labyrinthulean ACRs	0.303	0	1
+CHR00622	0	Stramenopiles	Labyrinthulean ACRs	0.4232	1	2
+CHR00623	0	Stramenopiles	Labyrinthulean ACRs	0.4232	1	2
+CHR00625	0	Stramenopiles	Labyrinthulean ACRs	0.4232	1	2
+CHR00626	0	Stramenopiles	Labyrinthulean ACRs	0.4232	1	2
+CHR00627	0	Stramenopiles	Labyrinthulean ACRs	0.4191	1	2
+CHR00628	0	Stramenopiles	Labyrinthulean ACRs	0.4115	2	2
+CHR00635	0	Stramenopiles	Labyrinthulean ACRs	0.4115	2	2
+CHR00638	0	Stramenopiles	Labyrinthulean ACRs	0.3527	0	2
+CHR00639	0	Stramenopiles	Labyrinthulean ACRs	0.3498	0	2
+CHR00640	0	Stramenopiles	Labyrinthulean ACRs	0.3621	0	2
+CHR00641	0	Stramenopiles	Labyrinthulean ACRs	0.3817	0	2
+CHR00642	0	Stramenopiles	Labyrinthulean ACRs	0.3734	0	2
+CHR00644	0	Stramenopiles	Labyrinthulean ACRs	0.3734	0	2
+CHR00645	0	Stramenopiles	Labyrinthulean ACRs	0.3487	0	2
+CHR00646	0	Stramenopiles	Labyrinthulean ACRs	0.3445	0	2
+CHR00647	0	Stramenopiles	Labyrinthulean ACRs	0.3445	0	2
+CHR00648	0	Stramenopiles	Labyrinthulean ACRs	0.3655	0	2
+CHR00649	0	Stramenopiles	Labyrinthulean ACRs	0.3571	0	2
+CHR00651	0	Stramenopiles	Labyrinthulean ACRs	0.3571	0	2
+CHR00657	1	Stramenopiles	MAST4/7 ACRs (MerMAIDs)	0.5042	1	2
+CHR00658	0	Stramenopiles	MAST4/7 ACRs (MerMAIDs)	0.9633	3	4
+CHR00659	0	Stramenopiles	MAST4/7 ACRs (MerMAIDs)	0.9837	3	4
+CHR00660	1	Stramenopiles	MAST4/7 ACRs (MerMAIDs)	0.5153	1	2
+CHR00661	1	Stramenopiles	MAST4/7 ACRs (MerMAIDs)	0.6709	1	2
+CHR00662	0	Stramenopiles	MAST4/7 ACRs (MerMAIDs)	0.7521	2	3
+CHR00663	1	Stramenopiles	MAST4/7 ACRs (MerMAIDs)	0.6709	1	2
+CHR00664	0	Viridiplantae	Green algal CCRs	0.4417	4	10
+CHR00665	0	Viridiplantae	Green algal CCRs	0.4417	4	10
+CHR00666	0	Viridiplantae	Green algal CCRs	0.4333	4	10
+CHR00669	1	Viridiplantae	Green algal CCRs	0.3682	0	5
+CHR00671	0	Viridiplantae	Green algal CCRs	0.3375	0	7
+CHR00672	0	Viridiplantae	Green algal CCRs	0.4333	4	10
+CHR00673	0	Viridiplantae	Green algal CCRs	0.4333	4	11
+CHR00674	0	Viridiplantae	Green algal CCRs	0.2863	0	0
+CHR00675	0	Viridiplantae	Green algal CCRs	0.3154	0	2
+CHR00677	0	Viridiplantae	Green algal CCRs	0.278	0	0
+CHR00680	0	Viridiplantae	Green algal CCRs	0.2656	0	0
+CHR00682	0	Viridiplantae	Green algal CCRs	0.2988	0	0
+CHR00683	0	Viridiplantae	Green algal CCRs	0.2365	0	0
+CHR00684	0	Viridiplantae	Green algal CCRs	0.2573	0	0
+CHR00685	0	Viridiplantae	Green algal CCRs	0.4458	4	10
+CHR00686	0	Viridiplantae	Green algal CCRs	0.2678	0	0
+CHR00687	0	Viridiplantae	Green algal CCRs	0.678	2	3
+CHR00688	0	Viridiplantae	Green algal CCRs	0.4812	8	11
+CHR00689	0	Viridiplantae	Green algal CCRs	0.4812	8	11
+CHR00691	1	Viridiplantae	Green algal CCRs	0.5708	1	3
+CHR00692	0	Viridiplantae	Green algal CCRs	1.0	2	4
+CHR00693	0	Viridiplantae	Green algal CCRs	0.2857	0	0
+CHR00694	1	Viridiplantae	Green algal CCRs	0.5708	1	2
+CHR00695	0	Viridiplantae	Green algal CCRs	0.3	0	1
+CHR00697	0	Viridiplantae	Green algal CCRs	0.3042	0	1
+CHR00699	0	Viridiplantae	Green algal CCRs	0.3042	0	1
+CHR00701	0	Viridiplantae	Green algal CCRs	0.2958	0	0
+CHR00702	0	Viridiplantae	Green algal CCRs	0.3	0	1
+CHR00703	0	Viridiplantae	Green algal CCRs	0.3042	0	3
+CHR00704	0	Viridiplantae	Green algal CCRs	0.4958	1	2
+CHR00705	0	Viridiplantae	Green algal CCRs	0.3167	0	2
+CHR00709	0	Viridiplantae	Green algal CCRs	0.2731	0	0
+CHR00712	0	Viridiplantae	Green algal CCRs	0.5397	1	7
+CHR00713	0	Viridiplantae	Green algal CCRs	0.3222	0	1
+CHR00715	0	Haptophyta	Haptophyte ACRs	0.3471	0	1
+CHR00716	0	Haptophyta	Haptophyte ACRs	0.3636	0	1
+CHR00717	0	Haptophyta	Haptophyte ACRs	0.3644	0	1
+CHR00718	0	Haptophyta	Haptophyte ACRs	0.3644	0	1
+CHR00720	0	Haptophyta	Haptophyte ACRs	0.3517	0	1
+CHR00722	0	Haptophyta	Haptophyte ACRs	0.3447	0	1
+CHR00723	0	Haptophyta	Haptophyte ACRs	0.3489	0	1
+CHR00726	0	Haptophyta	Haptophyte ACRs	0.3617	0	1
+CHR00728	0	Haptophyta	Haptophyte ACRs	0.4292	1	1
+CHR00729	0	Haptophyta	Haptophyte ACRs	0.4292	1	1
+CHR00731	0	Haptophyta	Haptophyte ACRs	0.3675	0	1
+CHR00734	0	Haptophyta	Haptophyte ACRs	0.3571	0	1
+CHR00736	0	Haptophyta	Haptophyte ACRs	0.3803	0	1
+CHR00738	0	Haptophyta	Haptophyte ACRs	0.3017	0	1
+CHR00740	0	Haptophyta	Haptophyte ACRs	0.3017	0	1
+CHR00745	0	Viridiplantae	Prasinophyte ACRs	0.3208	0	6
+CHR00746	0	Viridiplantae	Prasinophyte ACRs	0.318	0	1
+CHR00748	0	Viridiplantae	Prasinophyte ACRs	0.3431	0	5
+CHR00749	0	Viridiplantae	Prasinophyte ACRs	0.3502	0	3
+CHR00751	0	Viridiplantae	Prasinophyte ACRs	0.3473	0	2
+CHR00752	0	Viridiplantae	Prasinophyte ACRs	0.3515	0	2
+CHR00753	0	Viridiplantae	Prasinophyte ACRs	0.3431	0	3
+CHR00754	0	Viridiplantae	Prasinophyte ACRs	0.3431	0	2
+CHR00757	0	Viridiplantae	Prasinophyte ACRs	0.3933	0	1
+CHR00758	0	Viridiplantae	Prasinophyte ACRs	0.3319	0	1
+CHR00759	0	Viridiplantae	Prasinophyte ACRs	0.3431	0	2
+CHR00760	0	Viridiplantae	Prasinophyte ACRs	0.3797	0	3
+CHR00761	0	Giant viruses	Prasinophyte ACRs	0.346	0	1
+CHR00762	0	Viridiplantae	Prasinophyte ACRs	0.2468	0	0
+CHR00763	0	Viridiplantae	Prasinophyte ACRs	0.3178	0	1
+CHR00765	0	Giant viruses	Prasinophyte ACRs	0.3305	0	1
+CHR00766	0	Giant viruses	Prasinophyte ACRs	0.3093	0	2
+CHR00767	0	Viridiplantae	Prasinophyte ACRs	0.3278	0	6
+CHR00768	0	Viridiplantae	Prasinophyte ACRs	0.3278	0	3
+CHR00769	0	Viridiplantae	Prasinophyte ACRs	0.3278	0	3
+CHR00770	0	Viridiplantae	Prasinophyte ACRs	0.318	0	2
+CHR00771	0	Viridiplantae	Prasinophyte ACRs	0.3263	0	2
+CHR00772	0	Viridiplantae	Prasinophyte ACRs	0.3519	0	8
+CHR00773	0	Viridiplantae	Prasinophyte ACRs	0.3405	0	11
+CHR00774	0	Viridiplantae	Prasinophyte ACRs	0.3534	0	11
+CHR00775	1	Viridiplantae	Prasinophyte ACRs	0.2857	0	0
+CHR00778	0	Viridiplantae	Prasinophyte ACRs	0.3362	0	2
+CHR00779	0	Viridiplantae	Prasinophyte ACRs	0.6844	1	1
+CHR00781	0	Viridiplantae	Prasinophyte ACRs	0.3151	0	1
+CHR00786	0	Viridiplantae	Prasinophyte ACRs	0.3444	0	8
+CHR00789	0	Stramenopiles	Bicosoecid ACRs	0.3038	0	2
+CHR00793	0	Stramenopiles	Bicosoecid ACRs	0.3249	0	5
+CHR00794	0	Stramenopiles	Bicosoecid ACRs	0.3249	0	5
+CHR00795	0	Stramenopiles	Bicosoecid ACRs	0.3291	0	5
+CHR00797	0	Stramenopiles	Bicosoecid ACRs	0.2926	0	0
+CHR00807	0	Stramenopiles	Stramenopile (and other HF) CCRs	0.3581	0	8
+CHR00811	0	Alveolata	Dinoflagellate and colpodellid ChRs	0.2222	0	0
+CHR00813	0	Alveolata	Dinoflagellate and colpodellid ChRs	0.248	0	0
+CHR00814	0	Alveolata	Dinoflagellate and colpodellid ChRs	0.2439	0	0
+CHR00815	0	Alveolata	Dinoflagellate and colpodellid ChRs	0.2439	0	0
+CHR00816	0	Alveolata	Dinoflagellate and colpodellid ChRs	0.2317	0	0
+CHR00817	0	Stramenopiles	Stramenopile (and other HF) CCRs	0.2821	0	0
+CHR00819	0	Alveolata	Dinoflagellate and colpodellid ChRs	0.2716	0	0
+CHR00825	1	Cryptista	GpACR1-like ACRs	0.2863	0	0
+CHR00843	0	Stramenopiles	Stramenopile (and other HF) CCRs	0.2818	0	0
+CHR00859	1	Alveolata	Dinoflagellate and colpodellid ChRs	0.2146	0	0
+CHR00873	0	Alveolata	Dinoflagellate and colpodellid ChRs	0.417	1	1
+CHR00877	0	Alveolata	Dinoflagellate and colpodellid ChRs	0.248	0	0
+CHR00878	1	Cryptista	Cryptophyte ACRs	0.8223	16	20
+CHR00879	1	Cryptista	Cryptophyte ACRs	0.7654	2	18
+CHR00880	1	Cryptista	Cryptophyte ACRs	0.5021	14	24
+CHR00881	0	Stramenopiles	Labyrinthulean ACRs	0.4184	1	2
+CHR00882	0	Viridiplantae	Green algal CCRs	0.5353	8	9
+CHR00883	0	Stramenopiles	Labyrinthulean ACRs	0.4191	1	2
+CHR00884	0	Stramenopiles	Labyrinthulean ACRs	0.3817	0	2
+CHR00885	0	Stramenopiles	Labyrinthulean ACRs	0.3655	0	2
+CHR00886	0	Stramenopiles	Labyrinthulean ACRs	0.4115	2	2
+CHR00887	0	Stramenopiles	Labyrinthulean ACRs	0.3571	0	2
+CHR00888	0	Stramenopiles	Labyrinthulean ACRs	0.395	0	2
+CHR00889	0	Stramenopiles	Labyrinthulean ACRs	0.3814	0	2
+CHR00890	0	Stramenopiles	Labyrinthulean ACRs	0.3708	0	2
+CHR00891	0	Stramenopiles	Labyrinthulean ACRs	0.3498	0	2
+CHR00892	0	Stramenopiles	Labyrinthulean ACRs	0.3445	0	2
+CHR00893	0	Stramenopiles	Labyrinthulean ACRs	0.3734	0	2
+CHR00894	0	Stramenopiles	Labyrinthulean ACRs	0.3571	0	2
+CHR00895	0	Stramenopiles	Labyrinthulean ACRs	0.3277	0	2
+CHR00896	0	Stramenopiles	Labyrinthulean ACRs	0.3849	0	2
+CHR00897	0	Stramenopiles	Labyrinthulean ACRs	0.3926	0	2
+CHR00898	0	Stramenopiles	Labyrinthulean ACRs	0.3909	0	2
+CHR00899	0	Viridiplantae	Green algal CCRs	0.6556	8	10
+CHR00900	0	Viridiplantae	Green algal CCRs	0.6349	8	9
+CHR00901	0	Viridiplantae	Green algal CCRs	0.2875	0	0
+CHR00902	0	Cryptista	Cryptophyte CCRs	0.4332	2	4
+CHR00903	0	Cryptista	Cryptophyte ACRs	0.3667	0	15
+CHR00904	0	Cryptista	Cryptophyte ACRs	0.5537	15	22
+CHR00905	0	unassigned	Dinoflagellate and colpodellid ChRs	0.2612	0	0
+CHR00906	0	unassigned	Dinoflagellate and colpodellid ChRs	0.2863	0	0
+CHR00907	0	unassigned	Dinoflagellate and colpodellid ChRs	0.2282	0	0
+CHR00908	0	unassigned	Dinoflagellate and colpodellid ChRs	0.2522	0	0
+CHR00909	0	unassigned	Dinoflagellate and colpodellid ChRs	0.25	0	0
+CHR00910	0	unassigned	Dinoflagellate and colpodellid ChRs	0.2822	0	0
+CHR00911	0	unassigned	Dinoflagellate and colpodellid ChRs	0.2521	0	0
+CHR00912	0	unassigned	Dinoflagellate and colpodellid ChRs	0.2009	0	0
+CHR00913	0	unassigned	Dinoflagellate and colpodellid ChRs	0.2267	0	0
+CHR00914	0	unassigned	Dinoflagellate and colpodellid ChRs	0.2199	0	0
+CHR00915	0	unassigned	Dinoflagellate and colpodellid ChRs	0.2278	0	0
+CHR00916	0	unassigned	Dinoflagellate and colpodellid ChRs	0.2678	0	0
+CHR00917	0	unassigned	Dinoflagellate and colpodellid ChRs	0.2681	0	0
+CHR00918	0	unassigned	Dinoflagellate and colpodellid ChRs	0.2194	0	0
+CHR00919	0	unassigned	Dinoflagellate and colpodellid ChRs	0.265	0	0
+CHR00920	0	unassigned	Dinoflagellate and colpodellid ChRs	0.2363	0	0
+CHR00921	0	Alveolata	Dinoflagellate and colpodellid ChRs	0.2245	0	0
+CHR00922	0	Alveolata	Dinoflagellate and colpodellid ChRs	0.2439	0	0
+CHR00923	0	Alveolata	Dinoflagellate and colpodellid ChRs	0.2317	0	0
+CHR00924	0	Alveolata	Dinoflagellate and colpodellid ChRs	0.2159	0	0
+CHR00925	0	Alveolata	Dinoflagellate and colpodellid ChRs	0.2367	0	0
+CHR00926	0	Alveolata	Dinoflagellate and colpodellid ChRs	0.2305	0	0
+CHR00927	0	Alveolata	Dinoflagellate and colpodellid ChRs	0.2194	0	0
+CHR00928	0	Alveolata	Dinoflagellate and colpodellid ChRs	0.2305	0	0
+CHR00929	0	unassigned	Haptophyte ACRs	0.3863	0	1
+CHR00930	0	unassigned	Haptophyte ACRs	0.3333	0	1
+CHR00931	0	unassigned	Haptophyte ACRs	0.4851	1	1
+CHR00932	0	unassigned	Haptophyte ACRs	0.437	1	1
+CHR00933	0	unassigned	Haptophyte ACRs	0.3305	0	1
+CHR00934	0	unassigned	Haptophyte ACRs	0.3433	0	2
+CHR00935	0	unassigned	Haptophyte ACRs	0.3291	0	1
+CHR00936	0	unassigned	Haptophyte ACRs	0.3203	0	1
+CHR00937	0	unassigned	Haptophyte ACRs	0.3628	0	1
+CHR00938	0	unassigned	MAST4/7 ACRs (MerMAIDs)	0.6741	1	1
+CHR00939	0	unassigned	MAST4/7 ACRs (MerMAIDs)	0.29	0	0
+CHR00940	0	unassigned	MAST4/7 ACRs (MerMAIDs)	0.2971	0	0
+CHR00941	0	unassigned	MAST4/7 ACRs (MerMAIDs)	0.2845	0	0
+CHR00942	0	unassigned	MAST4/7 ACRs (MerMAIDs)	0.3114	0	1
+CHR00943	0	unassigned	MAST4/7 ACRs (MerMAIDs)	0.6471	3	4
+CHR00944	0	unassigned	Labyrinthulean ACRs	0.3	0	1
+CHR00945	0	unassigned	Labyrinthulean ACRs	0.2969	0	0
+CHR00946	0	unassigned	MAST4/7 ACRs (MerMAIDs)	0.3074	0	1
+CHR00947	0	unassigned	MAST4/7 ACRs (MerMAIDs)	0.5964	2	4
+CHR00948	0	unassigned	MAST4/7 ACRs (MerMAIDs)	0.5536	2	4
+CHR00949	0	unassigned	MAST4/7 ACRs (MerMAIDs)	0.7544	2	3
+CHR00950	0	unassigned	MAST4/7 ACRs (MerMAIDs)	0.5374	2	3
+CHR00951	0	unassigned	MAST4/7 ACRs (MerMAIDs)	0.3394	0	3
+CHR00952	0	unassigned	MAST4/7 ACRs (MerMAIDs)	0.29	0	0
+CHR00953	0	unassigned	MAST4/7 ACRs (MerMAIDs)	0.3907	0	2
+CHR00954	0	unassigned	MAST4/7 ACRs (MerMAIDs)	0.3619	0	8
+CHR00955	0	Alveolata	Dinoflagellate and colpodellid ChRs	0.2778	0	0
+CHR00956	0	Alveolata	Dinoflagellate and colpodellid ChRs	0.3917	0	1
+CHR00957	0	Alveolata	Colpodellid CCRs	0.3463	0	1
+CHR00958	0	Alveolata	Dinoflagellate and colpodellid ChRs	0.3957	0	1
+CHR00959	0	Alveolata	Colpodellid CCRs	0.4639	1	1
+CHR00960	0	Alveolata	Dinoflagellate and colpodellid ChRs	0.332	0	1
+CHR00961	0	Alveolata	Dinoflagellate and colpodellid ChRs	0.3198	0	1
+CHR00962	0	Alveolata	Dinoflagellate and colpodellid ChRs	0.3401	0	1
+CHR00963	0	Alveolata	Dinoflagellate and colpodellid ChRs	0.3401	0	1
+CHR00964	0	Alveolata	Colpodellid CCRs	0.8053	1	1
+CHR00965	0	Alveolata	Dinoflagellate and colpodellid ChRs	0.3198	0	1
+CHR00966	0	Alveolata	Colpodellid CCRs	0.3333	0	1
+CHR00967	0	Alveolata	Dinoflagellate and colpodellid ChRs	0.3603	0	1
+CHR00968	0	Alveolata	Colpodellid CCRs	0.4068	1	1
+CHR00969	0	Alveolata	Dinoflagellate and colpodellid ChRs	0.3077	0	1
+CHR00970	0	Alveolata	Dinoflagellate and colpodellid ChRs	0.332	0	1
+CHR00971	0	Alveolata	Dinoflagellate and colpodellid ChRs	0.4049	1	1
+CHR00972	1	Alveolata	Colpodellid CCRs	0.2447	0	0
+CHR00973	0	Alveolata	Colpodellid CCRs	0.9049	1	1
+CHR00974	0	Alveolata	Dinoflagellate and colpodellid ChRs	0.3036	0	1
+CHR00975	0	Alveolata	Colpodellid CCRs	0.5611	1	1
+CHR00976	0	Alveolata	Dinoflagellate and colpodellid ChRs	0.413	1	1
+CHR00977	0	Alveolata	Dinoflagellate and colpodellid ChRs	0.332	0	1
+CHR00978	0	Alveolata	Dinoflagellate and colpodellid ChRs	0.3482	0	1
+CHR00979	0	Alveolata	Colpodellid CCRs	0.3992	0	1
+CHR00980	0	Cryptista	Cryptophyte CCRs	0.4777	3	6
+CHR00981	1	Stramenopiles	Stramenopile (and other HF) CCRs	0.7582	2	6
+CHR00982	0	Haptophyta	Haptophyte ACRs	0.3571	0	1
+CHR00983	0	Haptophyta	Haptophyte ACRs	0.2966	0	0
+CHR00984	0	Haptophyta	Haptophyte ACRs	0.3574	0	1
+CHR00985	0	Haptophyta	Haptophyte ACRs	0.3734	0	1
+CHR00986	0	Viridiplantae	Green algal CCRs	0.7759	8	10
+CHR00987	0	Viridiplantae	Green algal CCRs	0.7552	8	10
+CHR00988	0	Viridiplantae	Green algal CCRs	0.722	8	9
+CHR00989	1	Stramenopiles	Stramenopile (and other HF) CCRs	0.8402	3	7
+CHR00990	1	Stramenopiles	Stramenopile (and other HF) CCRs	0.8402	2	7
+CHR00991	0	Viridiplantae	Green algal CCRs	0.5851	8	9
+CHR00992	0	Cryptista	Cryptophyte CCRs	0.6069	3	5
+CHR00993	0	Cryptista	Cryptophyte CCRs	0.3669	0	6
+CHR00994	1	Cryptista	Cryptophyte CCRs	0.8015	2	4
+CHR00995	0	unassigned	MAST4/7 ACRs (MerMAIDs)	0.287	0	0
+CHR00996	1	unassigned	MAST4/7 ACRs (MerMAIDs)	0.3242	0	1
+CHR00997	0	unassigned	MAST4/7 ACRs (MerMAIDs)	0.3184	0	1
+CHR00998	0	unassigned	MAST4/7 ACRs (MerMAIDs)	0.3139	0	1
+CHR00999	1	unassigned	MAST4/7 ACRs (MerMAIDs)	0.3242	0	1
+CHR01000	1	Stramenopiles	MAST4/7 ACRs (MerMAIDs)	0.3094	0	3
+CHR01001	1	Stramenopiles	MAST4/7 ACRs (MerMAIDs)	0.5153	2	3
+CHR01002	0	Stramenopiles	Bicosoecid ACRs	0.3362	0	8
+CHR01003	0	Cryptista	Cryptophyte ACRs	0.3708	0	16
+CHR01004	1	Cryptista	Cryptophyte ACRs	0.7695	3	22
+CHR01005	0	Cryptista	Cryptophyte ACRs	0.8958	19	24
+CHR01006	0	Cryptista	Cryptophyte ACRs	0.8458	19	24
+CHR01007	0	Cryptista	Cryptophyte ACRs	0.6	8	24
+CHR01008	0	Cryptista	Cryptophyte ACRs	0.5533	14	24
+CHR01009	0	Cryptista	Cryptophyte ACRs	0.5702	18	22
+CHR01010	0	Cryptista	Cryptophyte ACRs	0.5187	14	23
+CHR01011	0	Cryptista	Cryptophyte ACRs	0.8554	17	22
+CHR01012	0	Cryptista	Cryptophyte ACRs	0.7066	15	20
+CHR01013	0	Cryptista	Cryptophyte ACRs	0.6942	13	20
+CHR01014	0	Cryptista	Cryptophyte ACRs	0.6025	14	24
+CHR01015	0	Cryptista	Cryptophyte ACRs	0.7992	17	25
+CHR01016	0	unassigned	Dinoflagellate and colpodellid ChRs	0.2371	0	0
+CHR01017	0	Alveolata	Dinoflagellate and colpodellid ChRs	0.2204	0	0
+CHR01018	0	Viridiplantae	Green algal CCRs	0.6349	8	9
+CHR01020	0	Stramenopiles	MAST4/7 ACRs (MerMAIDs)	0.2819	0	0
+CHR01021	1	Stramenopiles	S16 ACRs	0.2694	0	0
+CHR01023	1	Stramenopiles	Stramenopile (and other HF) CCRs	0.4139	1	7
+CHR01024	1	Stramenopiles	Stramenopile (and other HF) CCRs	0.4139	2	8
+CHR01025	0	Stramenopiles	Stramenopile (and other HF) CCRs	0.345	0	1
+CHR01026	1	unassigned	Stramenopile (and other HF) CCRs	0.3487	0	4
+CHR01027	0	Stramenopiles	Stramenopile (and other HF) CCRs	0.3375	0	4
+CHR01028	0	Stramenopiles	Stramenopile (and other HF) CCRs	0.3195	0	3
+CHR01029	1	unassigned	Stramenopile (and other HF) CCRs	0.405	1	3
+CHR01030	0	unassigned	Stramenopile (and other HF) CCRs	0.2414	0	0
+CHR01031	0	Viridiplantae	Green algal CCRs	0.3	0	1
+CHR01032	0	Viridiplantae	Green algal CCRs	0.2958	0	0
+CHR01033	0	Viridiplantae	Green algal CCRs	0.3	0	1
+CHR01034	0	Viridiplantae	Green algal CCRs	0.3167	0	1
+CHR01035	1	Alveolata	Stramenopile (and other HF) CCRs	0.4797	1	6
+CHR01036	1	Alveolata	Stramenopile (and other HF) CCRs	0.4797	1	7
+CHR01037	0	Stramenopiles	mgR2-like ChRs	0.249	0	0
+CHR01038	0	unassigned	mgR2-like ChRs	0.2511	0	0
+CHR01039	0	unassigned	Stramenopile (and other HF) CCRs	0.416	1	8
+CHR01040	1	unassigned	Stramenopile (and other HF) CCRs	0.3702	0	3
+CHR01041	1	unassigned	Stramenopile (and other HF) CCRs	0.5702	2	5
+CHR01042	0	Viridiplantae	Green algal CCRs	0.3042	0	1
+CHR01043	0	Viridiplantae	Green algal CCRs	0.3	0	1
+CHR01044	1	Provora	MAST4/7 ACRs (MerMAIDs)	0.3467	0	4
+CHR01045	0	Opisthokonta	Stramenopile (and other HF) CCRs	0.3457	0	4
+CHR01046	0	Opisthokonta	Stramenopile (and other HF) CCRs	0.3347	0	5
+CHR01047	0	Opisthokonta	Stramenopile (and other HF) CCRs	0.3251	0	4
+CHR01048	1	Ancyromonadida	Ancyromonadid ChRs	0.2988	0	0
+CHR01049	0	Stramenopiles	Labyrinthulean ACRs	0.2756	0	0
+CHR01050	0	Stramenopiles	Labyrinthulean ACRs	0.3074	0	1
+CHR01051	0	Stramenopiles	Labyrinthulean ACRs	0.2949	0	0
+CHR01052	0	Stramenopiles	Labyrinthulean ACRs	0.2586	0	0
+CHR01053	0	Stramenopiles	Labyrinthulean ACRs	0.2297	0	0
+CHR01054	0	unassigned	mgR2-like ChRs	0.2544	0	0
+CHR01055	0	Cryptista	mgR2-like ChRs	0.2391	0	0
+CHR01058	0	Cryptista	mgR2-like ChRs	0.2325	0	0
+CHR01059	0	unassigned	mgR2-like ChRs	0.2367	0	0
+CHR01060	1	Ancyromonadida	Ancyromonadid ChRs	0.2988	0	0
+CHR01061	1	Giant viruses	TaraACR1-like ACRs	0.6726	1	1
+CHR01062	1	Giant viruses	TaraACR1-like ACRs	0.6726	1	1
+CHR01063	1	unassigned	Haptophyte ACRs	0.2833	0	0
+CHR01064	0	Viridiplantae	Green algal CCRs	0.5345	8	10
+CHR01065	0	Viridiplantae	Green algal CCRs	0.7303	8	10
+CHR01066	0	Viridiplantae	Green algal CCRs	0.5431	8	10
+CHR01067	0	Viridiplantae	Green algal CCRs	0.6141	8	9
+CHR01068	0	Viridiplantae	Green algal CCRs	0.6224	8	9
+CHR01084	0	Cryptista	Cryptophyte CCRs	0.2893	0	0
+CHR01085	0	Cryptista	Cryptophyte ACRs	0.3767	0	5
+CHR01086	0	Cryptista	Cryptophyte ACRs	0.4019	1	6
+CHR01087	1	unassigned	Stramenopile (and other HF) CCRs	0.5702	1	3
+CHR01088	1	Cryptista	Cryptophyte CCRs	0.3833	0	4
+CHR01089	0	Fungi	Blastoclad ChRs	0.2294	0	0
+CHR01096	0	Alveolata	Dinoflagellate and colpodellid ChRs	0.2405	0	0
+CHR01097	0	Alveolata	Dinoflagellate and colpodellid ChRs	0.2398	0	0
+CHR01098	0	Alveolata	Dinoflagellate and colpodellid ChRs	0.2439	0	0
+CHR01099	0	Alveolata	Dinoflagellate and colpodellid ChRs	0.2358	0	0
+CHR01100	0	Alveolata	Dinoflagellate and colpodellid ChRs	0.248	0	0
+CHR01101	0	Alveolata	Dinoflagellate and colpodellid ChRs	0.2358	0	0
+CHR01102	0	Alveolata	Dinoflagellate and colpodellid ChRs	0.2398	0	0
+CHR01103	0	Alveolata	Dinoflagellate and colpodellid ChRs	0.248	0	0
+CHR01104	0	Alveolata	Dinoflagellate and colpodellid ChRs	0.2447	0	0
+CHR01105	0	Alveolata	Dinoflagellate and colpodellid ChRs	0.2398	0	0
+CHR01106	0	Alveolata	Dinoflagellate and colpodellid ChRs	0.2398	0	0
+CHR01107	0	Alveolata	Dinoflagellate and colpodellid ChRs	0.2408	0	0
+CHR01108	0	Alveolata	Dinoflagellate and colpodellid ChRs	0.2439	0	0
+CHR01109	0	Alveolata	Dinoflagellate and colpodellid ChRs	0.2398	0	0
+CHR01110	0	Ancyromonadida	Ancyromonad ACRs	0.261	0	0
+CHR01112	1	unassigned	Labyrinthulean ACRs	0.6458	1	1
+CHR01113	1	unassigned	Labyrinthulean ACRs	0.6458	1	1
+CHR01114	0	unassigned	Ancyromonad ACRs	0.3686	0	2
+CHR01115	0	unassigned	Ancyromonad ACRs	0.5412	1	1

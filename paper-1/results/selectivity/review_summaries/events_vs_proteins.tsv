@@ -1,0 +1,6 @@
+scheme	events	distinct_proteins	by_scheme
+E1	67	67	
+E2	71	69	
+E5	77	77	
+E1+E2	138	76	
+E1+E2, nearest identity >= 0.40	36	34	E2:36

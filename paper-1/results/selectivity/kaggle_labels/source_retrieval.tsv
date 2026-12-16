@@ -1,0 +1,34 @@
+doi	route	pmcid	status	chars	note	seconds
+10.1016/j.bpj.2013.01.002	ncbi_pmc	PMC3576534	fragment_only	1448	europepmc_pmc:RetryError 	66.6
+10.1016/j.bpj.2016.05.001	ncbi_pmc	PMC4906376	fragment_only	1020	europepmc_pmc:RetryError 	104.2
+10.1016/j.cell.2011.12.004	ncbi_pmc	PMC4166436	fragment_only	685	europepmc_pmc:RetryError 	65.0
+10.1016/j.cub.2020.09.056	europepmc_abstract		abstract_only	649		5.1
+10.1016/j.jmb.2024.168844	europepmc_abstract		abstract_only	1771		5.2
+10.1038/nmeth.2836	ncbi_pmc	PMC3943671	full_text	73588		1.0
+10.1038/nn.2120	ncbi_pmc	PMC2692303	fragment_only	648	europepmc_pmc:RetryError 	81.4
+10.1038/s41467-019-11322-6	ncbi_pmc	PMC6658528	full_text	54736		3.4
+10.1038/s41467-022-35373-4	ncbi_pmc	PMC9772239	full_text	77687		4.7
+10.1038/s41598-023-34125-8	ncbi_pmc	PMC10147648	full_text	41925		4.7
+10.1038/s41598-023-34687-7	ncbi_pmc	PMC10172181	full_text	33259		0.6
+10.1038/s42003-021-01755-5	ncbi_pmc	PMC7902849	full_text	39556		0.5
+10.1038/srep43358	ncbi_pmc	PMC5335703	full_text	39922		2.6
+10.1073/pnas.122243399	ncbi_pmc	PMC124360	fragment_only	1936	europepmc_pmc:RetryError 	70.8
+10.1073/pnas.1936192100	ncbi_pmc	PMC283525	fragment_only	1927	europepmc_pmc:RetryError 	87.4
+10.1073/pnas.2005981117	ncbi_pmc	PMC7502701	fragment_only	2819	europepmc_pmc:RetryError 	67.4
+10.1074/jbc.M113.505495	ncbi_pmc	PMC3795289	fragment_only	2384	europepmc_pmc:RetryError 	82.4
+10.1101/2021.09.17.460684	biorxiv_jats		full_text	18340	epmc_search:RetryError 	77.4
+10.1101/2023.06.09.544329	biorxiv_jats		full_text	58627	epmc_search:RetryError 	196.5
+10.1101/2025.02.24.639930	ncbi_pmc	PMC11888301	full_text	82872		0.6
+10.1104/pp.109.143297	ncbi_pmc	PMC2736010	fragment_only	2318	europepmc_pmc:RetryError 	103.0
+10.1111/j.1751-1097.2011.01027.x	ncbi_pmc	PMC3253254	full_text	44896		0.9
+10.1126/sciadv.add7729	ncbi_pmc	PMC9733931	full_text	81839		0.8
+10.1126/science.1072068	europepmc_abstract		abstract_only	695		0.9
+10.1126/science.aaa7484	ncbi_pmc	PMC4764398	full_text	31656		0.4
+10.1126/science.aaw5202	ncbi_pmc	PMC6711485	full_text	76876		0.5
+10.1128/mBio.00115-11	ncbi_pmc	PMC3119535	full_text	37708		0.6
+10.1128/mBio.00657-20	ncbi_pmc	PMC7175095	full_text	43330		0.4
+10.1128/mBio.01656-21	ncbi_pmc	PMC8406140	full_text	44249		0.5
+10.1128/mbio.03039-22	ncbi_pmc	PMC9765531	full_text	48317		0.6
+10.1523/ENEURO.0174-18.2018	ncbi_pmc	PMC6051594	full_text	75723		0.6
+10.2142/biophysico.14.0_57	ncbi_pmc	PMC5468465	full_text	40473		2.8
+10.3389/fnmol.2022.976910	ncbi_pmc	PMC9396214	full_text	35378		0.5

@@ -1,0 +1,13 @@
+{
+ "supported_two_class_folds": 4,
+ "best_baseline": "B3_M2",
+ "best_baseline_bal_err": 0.2692307692307692,
+ "c1_bal_err": 0.23472222222222222,
+ "folds_c1_worse": 1,
+ "folds_compared": 4,
+ "earns_place": false,
+ "G5_n_outside_two_clades": 21,
+ "G5_anion": 13,
+ "G5_cation": 8,
+ "G5_reduces_to_known_contrast": false
+}

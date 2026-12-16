@@ -1,0 +1,7 @@
+id	symbol	status	nearest_P	nearest_P_label	nearest_identity	M1_residue90	M2_acidic_count
+CHR00989	HcKCR1	verified_E	CHR00990	cation	0.8402	C	2
+CHR00990	HcKCR2	verified_E	CHR00989	cation	0.8402	C	2
+CHR01023	B1ChR2	verified_E	CHR01024	cation	0.4139	C	2
+CHR01024	WlChR1, WiChR	verified_E	CHR01023	cation	0.4139	T	2
+CHR01035	CovKCR2	verified_E	CHR01036	cation	0.4797	S	2
+CHR01036	CovKCR1	verified_E	CHR01035	cation	0.4797	S	2
