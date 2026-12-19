@@ -1,0 +1,76 @@
+window	set	response	n	n_unobserved
+NC	allN_performed	all	8708	0
+NC	allN_performed	correct	4629	0
+NC	allN_performed	early lick	2047	0
+NC	allN_performed	incorrect	1998	0
+NC	allN_performed	no response	34	0
+NC	light_performed	all	2045	0
+NC	light_performed	correct	883	0
+NC	light_performed	early lick	371	0
+NC	light_performed	incorrect	771	0
+NC	light_performed	no response	20	0
+NC	reference_train	all	6242	0
+NC	reference_train	correct	3317	0
+NC	reference_train	early lick	1459	0
+NC	reference_train	incorrect	1447	0
+NC	reference_train	no response	19	0
+NC	target_PL	all	2033	0
+NC	target_PL	correct	1068	0
+NC	target_PL	early lick	460	0
+NC	target_PL	incorrect	490	0
+NC	target_PL	no response	15	0
+NC	target_PN	all	3792	0
+NC	target_PN	correct	2015	0
+NC	target_PN	early lick	890	0
+NC	target_PN	incorrect	873	0
+NC	target_PN	no response	14	0
+W1	allN_performed	all	8708	56
+W1	allN_performed	correct	4629	0
+W1	allN_performed	early lick	2047	56
+W1	allN_performed	incorrect	1998	0
+W1	allN_performed	no response	34	0
+W1	light_performed	all	2045	20
+W1	light_performed	correct	883	0
+W1	light_performed	early lick	371	20
+W1	light_performed	incorrect	771	0
+W1	light_performed	no response	20	0
+W1	reference_train	all	6242	40
+W1	reference_train	correct	3317	0
+W1	reference_train	early lick	1459	40
+W1	reference_train	incorrect	1447	0
+W1	reference_train	no response	19	0
+W1	target_PL	all	2033	11
+W1	target_PL	correct	1068	0
+W1	target_PL	early lick	460	11
+W1	target_PL	incorrect	490	0
+W1	target_PL	no response	15	0
+W1	target_PN	all	3792	24
+W1	target_PN	correct	2015	0
+W1	target_PN	early lick	890	24
+W1	target_PN	incorrect	873	0
+W1	target_PN	no response	14	0
+same_trial	allN_performed	all	8708	28
+same_trial	allN_performed	correct	4629	0
+same_trial	allN_performed	early lick	2047	28
+same_trial	allN_performed	incorrect	1998	0
+same_trial	allN_performed	no response	34	0
+same_trial	light_performed	all	2045	10
+same_trial	light_performed	correct	883	0
+same_trial	light_performed	early lick	371	10
+same_trial	light_performed	incorrect	771	0
+same_trial	light_performed	no response	20	0
+same_trial	reference_train	all	6242	20
+same_trial	reference_train	correct	3317	0
+same_trial	reference_train	early lick	1459	20
+same_trial	reference_train	incorrect	1447	0
+same_trial	reference_train	no response	19	0
+same_trial	target_PL	all	2033	4
+same_trial	target_PL	correct	1068	0
+same_trial	target_PL	early lick	460	4
+same_trial	target_PL	incorrect	490	0
+same_trial	target_PL	no response	15	0
+same_trial	target_PN	all	3792	15
+same_trial	target_PN	correct	2015	0
+same_trial	target_PN	early lick	890	15
+same_trial	target_PN	incorrect	873	0
+same_trial	target_PN	no response	14	0

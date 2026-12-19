@@ -1,0 +1,9 @@
+{
+ "W1_late_delay_0.65-1.25": 0.0625,
+ "S1_0.30-1.25": 0.015625,
+ "S2_early_0-0.6": 0.125,
+ "pre_trial_baseline_0.5s_before_pole_in_(after_intervention)": 1.0,
+ "E5_perf": 0.640625,
+ "E5_early": 0.859375,
+ "E5_noresp": 0.15625
+}

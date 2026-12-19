@@ -1,0 +1,407 @@
+{
+ "files_compared": 72,
+ "scores": {
+  "D0": {
+   "n": 1157883,
+   "changed": 0,
+   "maxdiff": 0.0
+  },
+  "D1": {
+   "n": 1284087,
+   "changed": 412561,
+   "maxdiff": 7.018850772387922
+  },
+  "D2": {
+   "n": 1284087,
+   "changed": 0,
+   "maxdiff": 0.0
+  }
+ },
+ "d1_cohort_means": [
+  {
+   "cohort": "thal",
+   "window": "SMP1",
+   "before": 0.5535981168037516,
+   "after": 0.5526426100938241,
+   "n55_before": 4,
+   "n55_after": 4
+  },
+  {
+   "cohort": "thal",
+   "window": "SMP2",
+   "before": 0.5555973846062685,
+   "after": 0.5557574487925355,
+   "n55_before": 5,
+   "n55_after": 5
+  },
+  {
+   "cohort": "thal",
+   "window": "SMP3",
+   "before": 0.5234829523844009,
+   "after": 0.5245882228286022,
+   "n55_before": 1,
+   "n55_after": 1
+  },
+  {
+   "cohort": "thal",
+   "window": "SMP_ALL",
+   "before": 0.5580198388030951,
+   "after": 0.5586722040230208,
+   "n55_before": 4,
+   "n55_after": 4
+  },
+  {
+   "cohort": "thal",
+   "window": "DLY1",
+   "before": 0.5783362993925291,
+   "after": 0.5812800245865727,
+   "n55_before": 5,
+   "n55_after": 5
+  },
+  {
+   "cohort": "thal",
+   "window": "DLY2",
+   "before": 0.508788186872718,
+   "after": 0.5083430464958726,
+   "n55_before": 2,
+   "n55_after": 2
+  },
+  {
+   "cohort": "thal",
+   "window": "DLY3",
+   "before": 0.543227678900097,
+   "after": 0.5414686811317482,
+   "n55_before": 3,
+   "n55_after": 3
+  },
+  {
+   "cohort": "thal",
+   "window": "DLY_ALL",
+   "before": 0.5709955270954081,
+   "after": 0.5697241358991401,
+   "n55_before": 4,
+   "n55_after": 4
+  },
+  {
+   "cohort": "thal",
+   "window": "W1",
+   "before": 0.5388427623497234,
+   "after": 0.5410007148581805,
+   "n55_before": 3,
+   "n55_after": 3
+  },
+  {
+   "cohort": "alm",
+   "window": "SMP1",
+   "before": 0.5902416028649392,
+   "after": 0.5942830353233581,
+   "n55_before": 6,
+   "n55_after": 7
+  },
+  {
+   "cohort": "alm",
+   "window": "SMP2",
+   "before": 0.5571953935977582,
+   "after": 0.5517204885621679,
+   "n55_before": 4,
+   "n55_after": 3
+  },
+  {
+   "cohort": "alm",
+   "window": "SMP3",
+   "before": 0.5571889959727825,
+   "after": 0.5602477990176595,
+   "n55_before": 3,
+   "n55_after": 3
+  },
+  {
+   "cohort": "alm",
+   "window": "SMP_ALL",
+   "before": 0.5871604741778562,
+   "after": 0.585664569646786,
+   "n55_before": 6,
+   "n55_after": 6
+  },
+  {
+   "cohort": "alm",
+   "window": "DLY1",
+   "before": 0.6052285537539092,
+   "after": 0.6058535773038586,
+   "n55_before": 6,
+   "n55_after": 6
+  },
+  {
+   "cohort": "alm",
+   "window": "DLY2",
+   "before": 0.6053109667111994,
+   "after": 0.6060727017682913,
+   "n55_before": 6,
+   "n55_after": 6
+  },
+  {
+   "cohort": "alm",
+   "window": "DLY3",
+   "before": 0.5828896181052005,
+   "after": 0.582012713165579,
+   "n55_before": 5,
+   "n55_after": 5
+  },
+  {
+   "cohort": "alm",
+   "window": "DLY_ALL",
+   "before": 0.6090973242437098,
+   "after": 0.6112199848462813,
+   "n55_before": 6,
+   "n55_after": 6
+  },
+  {
+   "cohort": "alm",
+   "window": "W1",
+   "before": 0.5894776547359896,
+   "after": 0.593627789335864,
+   "n55_before": 5,
+   "n55_after": 6
+  }
+ ],
+ "d1_max_abs_change_in_mean": 0.005474905035590227,
+ "gate_before": {
+  "scenario_A": false,
+  "n_candidates": 18,
+  "n_crit_i": 0,
+  "n_crit_ii": 0
+ },
+ "gate_after": {
+  "scenario_A": false,
+  "n_candidates": 18,
+  "n_crit_i": 0,
+  "n_crit_ii": 0
+ },
+ "size_slopes": [
+  {
+   "cohort": "thal",
+   "window": "W1",
+   "decoder": "D0",
+   "before": 0.01351667987494574,
+   "after": 0.01351667987494574,
+   "lo_after": -0.0013359767185626616,
+   "hi_after": 0.02836933646845414,
+   "nsess_before": 25,
+   "nsess_after": 25
+  },
+  {
+   "cohort": "thal",
+   "window": "W1",
+   "decoder": "D1",
+   "before": 0.01800580379439852,
+   "after": 0.017297763049549685,
+   "lo_after": 0.007745436775571159,
+   "hi_after": 0.026850089323528212,
+   "nsess_before": 25,
+   "nsess_after": 25
+  },
+  {
+   "cohort": "thal",
+   "window": "W1",
+   "decoder": "D2",
+   "before": 0.016705084686311437,
+   "after": 0.016705084686311437,
+   "lo_after": 0.007599170255213585,
+   "hi_after": 0.02581099911740929,
+   "nsess_before": 25,
+   "nsess_after": 25
+  },
+  {
+   "cohort": "thal",
+   "window": "SMP_ALL",
+   "decoder": "D0",
+   "before": 0.015789202743945758,
+   "after": 0.015789202743945758,
+   "lo_after": 0.003894027885369928,
+   "hi_after": 0.027684377602521588,
+   "nsess_before": 25,
+   "nsess_after": 25
+  },
+  {
+   "cohort": "thal",
+   "window": "SMP_ALL",
+   "decoder": "D1",
+   "before": 0.01792422130130917,
+   "after": 0.01862512640913387,
+   "lo_after": 0.001938955295176726,
+   "hi_after": 0.03531129752309102,
+   "nsess_before": 25,
+   "nsess_after": 25
+  },
+  {
+   "cohort": "thal",
+   "window": "SMP_ALL",
+   "decoder": "D2",
+   "before": 0.020803378730553945,
+   "after": 0.020803378730553945,
+   "lo_after": 0.006855371018900122,
+   "hi_after": 0.034751386442207766,
+   "nsess_before": 25,
+   "nsess_after": 25
+  },
+  {
+   "cohort": "thal",
+   "window": "DLY_ALL",
+   "decoder": "D0",
+   "before": 0.011638867280995077,
+   "after": 0.011638867280995077,
+   "lo_after": -0.007554483827401233,
+   "hi_after": 0.03083221838939139,
+   "nsess_before": 25,
+   "nsess_after": 25
+  },
+  {
+   "cohort": "thal",
+   "window": "DLY_ALL",
+   "decoder": "D1",
+   "before": 0.01850978863796075,
+   "after": 0.01896171255503212,
+   "lo_after": -0.0021202039277148643,
+   "hi_after": 0.040043629037779103,
+   "nsess_before": 25,
+   "nsess_after": 25
+  },
+  {
+   "cohort": "thal",
+   "window": "DLY_ALL",
+   "decoder": "D2",
+   "before": 0.02244187150697717,
+   "after": 0.02244187150697717,
+   "lo_after": 0.005417659323182267,
+   "hi_after": 0.03946608369077208,
+   "nsess_before": 25,
+   "nsess_after": 25
+  },
+  {
+   "cohort": "alm",
+   "window": "W1",
+   "decoder": "D0",
+   "before": 0.017636021360932817,
+   "after": 0.017636021360932817,
+   "lo_after": 0.0008114195002647193,
+   "hi_after": 0.034460623221600914,
+   "nsess_before": 18,
+   "nsess_after": 18
+  },
+  {
+   "cohort": "alm",
+   "window": "W1",
+   "decoder": "D1",
+   "before": 0.02715216215265021,
+   "after": 0.027075373760330285,
+   "lo_after": 0.013989250799084165,
+   "hi_after": 0.0401614967215764,
+   "nsess_before": 18,
+   "nsess_after": 18
+  },
+  {
+   "cohort": "alm",
+   "window": "W1",
+   "decoder": "D2",
+   "before": 0.027946619219072627,
+   "after": 0.027946619219072627,
+   "lo_after": 0.00976074732174162,
+   "hi_after": 0.046132491116403634,
+   "nsess_before": 18,
+   "nsess_after": 18
+  },
+  {
+   "cohort": "alm",
+   "window": "SMP_ALL",
+   "decoder": "D0",
+   "before": 0.007232585020458417,
+   "after": 0.007232585020458415,
+   "lo_after": -0.009529932181752354,
+   "hi_after": 0.023995102222669186,
+   "nsess_before": 18,
+   "nsess_after": 18
+  },
+  {
+   "cohort": "alm",
+   "window": "SMP_ALL",
+   "decoder": "D1",
+   "before": 0.01314912151152081,
+   "after": 0.012265078295703275,
+   "lo_after": -0.005023481554506317,
+   "hi_after": 0.029553638145912865,
+   "nsess_before": 18,
+   "nsess_after": 18
+  },
+  {
+   "cohort": "alm",
+   "window": "SMP_ALL",
+   "decoder": "D2",
+   "before": 0.019759960507378282,
+   "after": 0.019759960507378282,
+   "lo_after": 0.008347484496930535,
+   "hi_after": 0.03117243651782603,
+   "nsess_before": 18,
+   "nsess_after": 18
+  },
+  {
+   "cohort": "alm",
+   "window": "DLY_ALL",
+   "decoder": "D0",
+   "before": 0.023541333435452505,
+   "after": 0.023541333435452505,
+   "lo_after": 0.007180350704433968,
+   "hi_after": 0.03990231616647104,
+   "nsess_before": 18,
+   "nsess_after": 18
+  },
+  {
+   "cohort": "alm",
+   "window": "DLY_ALL",
+   "decoder": "D1",
+   "before": 0.035032380154697375,
+   "after": 0.03433127819194264,
+   "lo_after": 0.022575779410537185,
+   "hi_after": 0.0460867769733481,
+   "nsess_before": 18,
+   "nsess_after": 18
+  },
+  {
+   "cohort": "alm",
+   "window": "DLY_ALL",
+   "decoder": "D2",
+   "before": 0.040901104821076055,
+   "after": 0.040901104821076055,
+   "lo_after": 0.024211827334220067,
+   "hi_after": 0.05759038230793204,
+   "nsess_before": 18,
+   "nsess_after": 18
+  }
+ ],
+ "choice_readings": [
+  {
+   "cohort": "thal",
+   "before": {
+    "not distinguished": 53,
+    "instruction-dominated": 1
+   },
+   "after": {
+    "not distinguished": 53,
+    "instruction-dominated": 1
+   },
+   "changed": []
+  },
+  {
+   "cohort": "alm",
+   "before": {
+    "not distinguished": 50,
+    "choice-dominated": 2,
+    "instruction-dominated": 2
+   },
+   "after": {
+    "not distinguished": 50,
+    "choice-dominated": 2,
+    "instruction-dominated": 2
+   },
+   "changed": []
+  }
+ ]
+}

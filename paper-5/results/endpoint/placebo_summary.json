@@ -1,0 +1,18 @@
+{
+ "label_permutation": {
+  "n": 2000,
+  "observed_cohort_mean": -0.0349109720017011,
+  "null_sd": 0.10760532850305587,
+  "null_abs95": 0.2116446252420564,
+  "p_perm": 0.7546226886556722,
+  "false_exclusion_rate_95CI": 0.045,
+  "equivalence_rate_at_margin": 0.013
+ },
+ "placebo_split_PN": {
+  "n": 500,
+  "null_sd": 0.12218609915914973,
+  "null_abs95": 0.23327311240759788,
+  "false_exclusion_rate_95CI": 0.044,
+  "equivalence_rate_at_margin": 0.004
+ }
+}

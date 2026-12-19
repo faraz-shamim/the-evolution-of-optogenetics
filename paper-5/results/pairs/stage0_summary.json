@@ -1,0 +1,27 @@
+{
+ "sessions": 40,
+ "animals": 7,
+ "rows": 13417,
+ "performed_active_rows": 11141,
+ "status_counts": {
+  "N": 10854,
+  "L": 2045,
+  "O": 518
+ },
+ "targets_noLight_performed_active": 8708,
+ "drop_reasons": {
+  "eligible": 5825,
+  "history_not_performed": 7,
+  "history_outside_active": 76,
+  "interval_gt_30s": 2,
+  "other_light_in_history": 771,
+  "second_previous_light": 2027
+ },
+ "pairs_PL": 2033,
+ "pairs_PN": 3792,
+ "interior_nonperforming_rows": 134,
+ "rows_outside_active": 2142,
+ "consecutive_L_pairs": 0,
+ "L_followed_by_performed": 2037,
+ "L_total_with_successor": 2045
+}

@@ -1,0 +1,53 @@
+{
+ "temporal": {
+  "weak_throughout": true,
+  "max_cohort_mean_auc": 0.5836081207219588,
+  "max_at": [
+   "D0",
+   "DLY1"
+  ],
+  "temporal_shift": false,
+  "shift_cases": [],
+  "w1_specific": false,
+  "w1_specific_decoders": [],
+  "windows_with_5_animals_ge055": [
+   [
+    "D1",
+    "SMP2"
+   ],
+   [
+    "D2",
+    "SMP2"
+   ],
+   [
+    "D2",
+    "SMP_ALL"
+   ],
+   [
+    "D0",
+    "DLY1"
+   ],
+   [
+    "D1",
+    "DLY1"
+   ],
+   [
+    "D2",
+    "DLY1"
+   ]
+  ]
+ },
+ "gate": {
+  "scenario_A": false,
+  "n_candidates": 18,
+  "n_crit_i": 0,
+  "n_crit_ii": 0
+ },
+ "positive_control": {
+  "n_animals": 7,
+  "mean_auc": 0.5741010065792619,
+  "n_ge055": 5,
+  "required_animals": 5,
+  "recovered": false
+ }
+}

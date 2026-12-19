@@ -1,0 +1,10 @@
+window	level	sessions_attempted	sessions_short	sessions_usable	valid_draws_D0	possible_draws_D0
+W1	3	40	0	37	733	740
+W1	5	40	4	33	659	660
+W1	8	40	12	25	500	500
+SMP_ALL	3	40	0	37	739	740
+SMP_ALL	5	40	4	33	660	660
+SMP_ALL	8	40	12	25	500	500
+DLY_ALL	3	40	0	37	732	740
+DLY_ALL	5	40	4	33	660	660
+DLY_ALL	8	40	12	25	500	500

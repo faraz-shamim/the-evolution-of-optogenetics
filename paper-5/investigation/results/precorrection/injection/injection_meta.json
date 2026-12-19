@@ -1,0 +1,16 @@
+{
+ "delta_detectability_80": null,
+ "grid": [
+  0.0,
+  0.05,
+  0.1,
+  0.15,
+  0.2,
+  0.3
+ ],
+ "n_draws": 2000,
+ "seed_stream": "SeedSequence([20261217, crc32('inject'), 1])",
+ "block": 20,
+ "separation_reference": 0.139,
+ "note": "synthetic detectability under stated assumptions; not a power estimate of the original design"
+}

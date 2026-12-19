@@ -1,0 +1,14 @@
+{
+ "delay_nonearly_min": 1.2999999999992724,
+ "delay_nonearly_max": 1.3100000000004002,
+ "delay_nonearly_median": 1.300000000000182,
+ "n_nonearly": 8602,
+ "delay_early_min": 1.25,
+ "delay_early_median": 1.6900000000000546,
+ "n_early": 2539,
+ "pole_in_after_start_median": 0.5700000000001637,
+ "pole_out_after_start_median": 1.8700000000001182,
+ "baseline_start_min": 0.06999999999970896,
+ "baseline_start_max": 0.08000000000083674,
+ "n_valid_targets": 5825
+}
